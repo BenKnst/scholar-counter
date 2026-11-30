@@ -1,28 +1,28 @@
 {
-  "aktualisiert": "2026-11-30T00:26:40Z",
+  "aktualisiert": "2026-11-30T19:28:29Z",
   "profil": {
     "name": "Matthew J Page",
     "affiliation": "School of Public Health and Preventive Medicine, Monash University",
-    "zitationen": 378552,
-    "zitationen_5j": 355181,
-    "h_index": 92,
+    "zitationen": 379278,
+    "zitationen_5j": 355882,
+    "h_index": 91,
     "i10_index": 218,
     "pro_jahr": {
       "2016": 1225,
-      "2017": 2083,
-      "2018": 3224,
+      "2017": 2086,
+      "2018": 3223,
       "2019": 4765,
-      "2020": 8253,
-      "2021": 16023,
-      "2022": 32409,
-      "2023": 45251,
-      "2024": 60241,
-      "2025": 84883,
-      "2026": 113923
+      "2020": 8251,
+      "2021": 16022,
+      "2022": 32413,
+      "2023": 45252,
+      "2024": 60248,
+      "2025": 84906,
+      "2026": 114578
     }
   },
   "h_countdown": {
-    "naechster": 93,
+    "naechster": 92,
     "fehlend": 1
   },
   "publikationen": [
@@ -30,133 +30,133 @@
       "id": "YNUamsYAAAAJ:tuHXwOkdijsC",
       "titel": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
       "jahr": "2021",
-      "zitationen": 198747,
+      "zitationen": 199234,
       "cites_id": "15727065504675327747"
     },
     {
       "id": "YNUamsYAAAAJ:OU6Ihb5iCvQC",
       "titel": "RoB 2: a revised tool for assessing risk of bias in randomised trials",
       "jahr": "2019",
-      "zitationen": 41084,
+      "zitationen": 41212,
       "cites_id": "6745803066368996883,2317065933090729727"
     },
     {
       "id": "YNUamsYAAAAJ:geHnlv5EZngC",
       "titel": "Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement",
       "jahr": "2015",
-      "zitationen": 27882,
+      "zitationen": 27883,
       "cites_id": "17703042528107474191,9311875780471840,7943097671939597726"
     },
     {
       "id": "YNUamsYAAAAJ:b1wdh0AR-JQC",
       "titel": "PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews",
       "jahr": "2021",
-      "zitationen": 17283,
+      "zitationen": 17309,
       "cites_id": "5690463728863156963"
     },
     {
       "id": "YNUamsYAAAAJ:sSrBHYA8nusC",
       "titel": "Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015: elaboration and explanation",
       "jahr": "2015",
-      "zitationen": 15911,
+      "zitationen": 15917,
       "cites_id": "12815720499468935333"
     },
     {
       "id": "YNUamsYAAAAJ:XiSMed-E-HIC",
       "titel": "Updated guidance for trusted systematic reviews: a new edition of the Cochrane Handbook for Systematic Reviews of Interventions",
       "jahr": "2019",
-      "zitationen": 6943,
+      "zitationen": 6950,
       "cites_id": "3718534597767837960"
     },
     {
       "id": "YNUamsYAAAAJ:PR6Y55bgFSsC",
       "titel": "PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews",
       "jahr": "2021",
-      "zitationen": 6278,
+      "zitationen": 6314,
       "cites_id": "8077882857217203497"
     },
     {
       "id": "YNUamsYAAAAJ:epqYDVWIO7EC",
       "titel": "PRISMA2020: An R package and Shiny app for producing PRISMA 2020-compliant flow diagrams, with interactivity for optimised digital transparency and Open …",
       "jahr": "2022",
-      "zitationen": 6245,
+      "zitationen": 6255,
       "cites_id": "6797611052934917198"
     },
     {
       "id": "YNUamsYAAAAJ:P7Ujq4OLJYoC",
       "titel": "& Moher, D.(2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
       "jahr": "2021",
-      "zitationen": 5404,
-      "cites_id": "1330299720383577910,3666202426207734400,10445972481363247532,4037248056392633329,4015515542120469083,6013073029393982711,5946791055383014823,5816201406756526325,9038770924994843814,9504952845505764018,15152660073909931943"
+      "zitationen": 5455,
+      "cites_id": "1330299720383577910,3666202426207734400,10445972481363247532,4037248056392633329,6013073029393982711,4015515542120469083,5946791055383014823,5816201406756526325,9038770924994843814,9504952845505764018,15152660073909931943"
     },
     {
       "id": "YNUamsYAAAAJ:TIZ-Mc8IlK0C",
       "titel": "Declaración PRISMA 2020: una guía actualizada para la publicación de revisiones sistemáticas",
       "jahr": "2021",
-      "zitationen": 5278,
+      "zitationen": 5299,
       "cites_id": "10232133199030025595,11421451860880031229"
     },
     {
       "id": "YNUamsYAAAAJ:K3LRdlH-MEoC",
       "titel": "Assessing risk of bias in a randomized trial",
       "jahr": "2019",
-      "zitationen": 4172,
+      "zitationen": 4171,
       "cites_id": "11706334947502566373,11198088696226515691,8454812573214221379,4524565614850230781,16265245498865620161,11437740394558893825,8519019762677539271"
     },
     {
       "id": "YNUamsYAAAAJ:_B80troHkn4C",
       "titel": "Updating guidance for reporting systematic reviews: development of the PRISMA 2020 statement",
       "jahr": "2021",
-      "zitationen": 3999,
+      "zitationen": 4003,
       "cites_id": "15367804918615098770"
     },
     {
       "id": "YNUamsYAAAAJ:M05iB0D1s5AC",
       "titel": "ROBIS: a new tool to assess risk of bias in systematic reviews was developed",
       "jahr": "2016",
-      "zitationen": 2841,
+      "zitationen": 2845,
       "cites_id": "16189922986406788839"
     },
     {
       "id": "YNUamsYAAAAJ:URolC5Kub84C",
       "titel": "RoB 2: a revised tool for assessing risk of bias in randomised trials. BMJ 366: l4898",
       "jahr": "2019",
-      "zitationen": 1776,
+      "zitationen": 1781,
       "cites_id": "17966842809896872844"
     },
     {
       "id": "YNUamsYAAAAJ:tz746QTLzJkC",
       "titel": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71. Documento en línea",
       "jahr": "2021",
-      "zitationen": 1535,
+      "zitationen": 1562,
       "cites_id": "5956344626895185154,12435455706196210017,3115340049700163654,9944314773744862820"
     },
     {
       "id": "YNUamsYAAAAJ:ZHo1McVdvXMC",
       "titel": "A revised tool for assessing risk of bias in randomized trials",
       "jahr": "2016",
-      "zitationen": 1526,
+      "zitationen": 1527,
       "cites_id": "2029469634662747117"
     },
     {
       "id": "YNUamsYAAAAJ:WbkHhVStYXYC",
       "titel": "Assessing risk of bias due to missing results in a synthesis",
       "jahr": "2019",
-      "zitationen": 1247,
+      "zitationen": 1248,
       "cites_id": "9238658644473447579,18320461742126717540,8700440450768778898"
     },
     {
       "id": "YNUamsYAAAAJ:aIdbFUkbNIkC",
       "titel": "& Moher, D.(2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71",
       "jahr": null,
-      "zitationen": 1177,
+      "zitationen": 1182,
       "cites_id": "12477873933138165315"
     },
     {
       "id": "YNUamsYAAAAJ:6ZxmRoH8BuwC",
       "titel": "A declaração PRISMA 2020: diretriz atualizada para relatar revisões sistemáticas",
       "jahr": "2023",
-      "zitationen": 1118,
+      "zitationen": 1129,
       "cites_id": "8291070616290827547"
     },
     {
@@ -170,7 +170,7 @@
       "id": "YNUamsYAAAAJ:j8SEvjWlNXcC",
       "titel": "Preferred reporting items for systematic reviews and meta‐analyses in ecology and evolutionary biology: a PRISMA extension",
       "jahr": "2021",
-      "zitationen": 960,
+      "zitationen": 961,
       "cites_id": "4658083086918633220"
     },
     {
@@ -191,7 +191,7 @@
       "id": "YNUamsYAAAAJ:u9iWguZQMMsC",
       "titel": "Considering bias and conflicts of interest among the included studies",
       "jahr": "2019",
-      "zitationen": 782,
+      "zitationen": 785,
       "cites_id": "2284935392186438243,6248824717987146475,5367881550731499178,16388629141687971839,11302995877334937558"
     },
     {
@@ -254,29 +254,22 @@
       "id": "YNUamsYAAAAJ:AYInfyleIOsC",
       "titel": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. Syst Rev. 2021; 10: 89",
       "jahr": "2021",
-      "zitationen": 437,
+      "zitationen": 438,
       "cites_id": "5384054248985572694"
     },
     {
       "id": "YNUamsYAAAAJ:_kc_bZDykSQC",
       "titel": "Splinting for carpal tunnel syndrome",
       "jahr": "2012",
-      "zitationen": 417,
+      "zitationen": 418,
       "cites_id": "7260091671432079872,14116869828606862789"
     },
     {
       "id": "YNUamsYAAAAJ:EaFouW7jFu4C",
       "titel": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 372, n71 (2021)",
       "jahr": "2022",
-      "zitationen": 409,
+      "zitationen": 411,
       "cites_id": "2813355123434113940"
-    },
-    {
-      "id": "YNUamsYAAAAJ:4Yq6kJLCcecC",
-      "titel": "Boutron.(2021)",
-      "jahr": null,
-      "zitationen": 405,
-      "cites_id": "603206062951670119,8857508307948564584"
     },
     {
       "id": "YNUamsYAAAAJ:J_g5lzvAfSwC",
@@ -289,7 +282,7 @@
       "id": "YNUamsYAAAAJ:M3ejUd6NZC8C",
       "titel": "Manual therapy and exercise for adhesive capsulitis (frozen shoulder)",
       "jahr": "2014",
-      "zitationen": 398,
+      "zitationen": 400,
       "cites_id": "4224189780301030053"
     },
     {
@@ -303,14 +296,21 @@
       "id": "YNUamsYAAAAJ:4X0JR2_MtJMC",
       "titel": "RoB 2: A revised tool for assessing risk of bias in randomised trials. BMJ, 366, Article l4898",
       "jahr": "2019",
-      "zitationen": 387,
+      "zitationen": 388,
       "cites_id": "13709373195366711007,12664312984089450574"
+    },
+    {
+      "id": "YNUamsYAAAAJ:4Yq6kJLCcecC",
+      "titel": "Boutron.(2021)",
+      "jahr": null,
+      "zitationen": 380,
+      "cites_id": "603206062951670119,8857508307948564584"
     },
     {
       "id": "YNUamsYAAAAJ:-yGd096yOn8C",
       "titel": "& Alonso-Fernández, S.(2021). Declaración PRISMA 2020: una guía actualizada para la publicación de revisiones sistemáticas",
       "jahr": null,
-      "zitationen": 382,
+      "zitationen": 378,
       "cites_id": "8165844507561716350"
     },
     {
@@ -331,7 +331,7 @@
       "id": "YNUamsYAAAAJ:yD5IFk8b50cC",
       "titel": "Dealing with effect size multiplicity in systematic reviews and meta‐analyses",
       "jahr": "2018",
-      "zitationen": 352,
+      "zitationen": 353,
       "cites_id": "1901146431596837117"
     },
     {
@@ -373,7 +373,7 @@
       "id": "YNUamsYAAAAJ:yqoGN6RLRZoC",
       "titel": "The problems with systematic reviews: a living systematic review",
       "jahr": "2023",
-      "zitationen": 287,
+      "zitationen": 288,
       "cites_id": "4106461066022096314"
     },
     {
@@ -408,14 +408,14 @@
       "id": "YNUamsYAAAAJ:Hck25ST_3aIC",
       "titel": "Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis [last updated August 2024]",
       "jahr": "2024",
-      "zitationen": 245,
+      "zitationen": 247,
       "cites_id": "8944266367820994373"
     },
     {
       "id": "YNUamsYAAAAJ:dAp6zn-oMfAC",
       "titel": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ [Internet]. 2021 Mar 29 [cited 2023 Apr 30]; n71–1",
       "jahr": null,
-      "zitationen": 230,
+      "zitationen": 231,
       "cites_id": "17933509062984935139"
     },
     {
@@ -443,7 +443,7 @@
       "id": "YNUamsYAAAAJ:qxL8FJ1GzNcC",
       "titel": "Electrotherapy modalities for adhesive capsulitis (frozen shoulder)",
       "jahr": "1996",
-      "zitationen": 217,
+      "zitationen": 218,
       "cites_id": "14279451338417160927"
     },
     {
@@ -457,8 +457,15 @@
       "id": "YNUamsYAAAAJ:WHdLCjDvYFkC",
       "titel": "ROB-ME: a tool for assessing risk of bias due to missing evidence in systematic reviews with meta-analysis",
       "jahr": "2023",
-      "zitationen": 187,
+      "zitationen": 186,
       "cites_id": "9496248617341944599"
+    },
+    {
+      "id": "YNUamsYAAAAJ:rOcdG6UcVlcC",
+      "titel": "Cochrane Handbook for Systematic Reviews of Interventions version 6.4 (updated August 2023)[Internet].[cited 2024 Apr 25]",
+      "jahr": null,
+      "zitationen": 180,
+      "cites_id": "7753807117392701153"
     },
     {
       "id": "YNUamsYAAAAJ:hNSvKAmkeYkC",
@@ -466,13 +473,6 @@
       "jahr": "2020",
       "zitationen": 178,
       "cites_id": "6624391445067014757"
-    },
-    {
-      "id": "YNUamsYAAAAJ:rOcdG6UcVlcC",
-      "titel": "Cochrane Handbook for Systematic Reviews of Interventions version 6.4 (updated August 2023)[Internet].[cited 2024 Apr 25]",
-      "jahr": null,
-      "zitationen": 177,
-      "cites_id": "7753807117392701153"
     },
     {
       "id": "YNUamsYAAAAJ:Ade32sEp0pkC",
@@ -485,7 +485,7 @@
       "id": "YNUamsYAAAAJ:lYAcb2jw7qUC",
       "titel": "Available from https://www. cochrane. org/handbook",
       "jahr": "2023",
-      "zitationen": 164,
+      "zitationen": 166,
       "cites_id": "7659474289279162497"
     },
     {
@@ -538,10 +538,17 @@
       "cites_id": "12473806193929070592"
     },
     {
+      "id": "YNUamsYAAAAJ:natZJ_-F0IUC",
+      "titel": "Cochrane Handbook for Systematic Reviews of Interventions. Version 6.3. Cochrane; 2024",
+      "jahr": "2024",
+      "zitationen": 140,
+      "cites_id": "286725987149928404,1670703355556021719,12839053579233802855"
+    },
+    {
       "id": "YNUamsYAAAAJ:hMsQuOkrut0C",
       "titel": "ROB-MEN: a tool to assess risk of bias due to missing evidence in network meta-analysis",
       "jahr": "2021",
-      "zitationen": 139,
+      "zitationen": 140,
       "cites_id": "9562099692493317140"
     },
     {
@@ -559,17 +566,10 @@
       "cites_id": "12553666060544685585"
     },
     {
-      "id": "YNUamsYAAAAJ:natZJ_-F0IUC",
-      "titel": "Cochrane Handbook for Systematic Reviews of Interventions. Version 6.3. Cochrane; 2024",
-      "jahr": "2024",
-      "zitationen": 135,
-      "cites_id": "286725987149928404,12839053579233802855,1670703355556021719"
-    },
-    {
       "id": "YNUamsYAAAAJ:b0M2c_1WBrUC",
       "titel": "Effect of alcohol consumption on food energy intake: a systematic review and meta-analysis",
       "jahr": "2019",
-      "zitationen": 135,
+      "zitationen": 136,
       "cites_id": "8831511847616922410"
     },
     {
@@ -578,13 +578,6 @@
       "jahr": "2021",
       "zitationen": 133,
       "cites_id": "6661080568464499541"
-    },
-    {
-      "id": "YNUamsYAAAAJ:WWeOtg8bX_EC",
-      "titel": "RoB2: arevised toolforassessingriskofbiasinrandomisedtrials",
-      "jahr": "2019",
-      "zitationen": 133,
-      "cites_id": "471209873759482249"
     },
     {
       "id": "YNUamsYAAAAJ:86PQX7AUzd4C",
@@ -601,18 +594,18 @@
       "cites_id": "16398287886706663798"
     },
     {
+      "id": "YNUamsYAAAAJ:RYcK_YlVTxYC",
+      "titel": "Reproducible research practices are underused in systematic reviews of biomedical interventions",
+      "jahr": "2018",
+      "zitationen": 117,
+      "cites_id": "185178873214218090"
+    },
+    {
       "id": "YNUamsYAAAAJ:CaZNVDsoPx4C",
       "titel": "Prevalence and predictors of data and code sharing in the medical and health sciences: systematic review with meta-analysis of individual participant data",
       "jahr": "2023",
       "zitationen": 116,
       "cites_id": "9500512644811201863"
-    },
-    {
-      "id": "YNUamsYAAAAJ:RYcK_YlVTxYC",
-      "titel": "Reproducible research practices are underused in systematic reviews of biomedical interventions",
-      "jahr": "2018",
-      "zitationen": 116,
-      "cites_id": "185178873214218090"
     },
     {
       "id": "YNUamsYAAAAJ:9ZlFYXVOiuMC",
@@ -639,7 +632,7 @@
       "id": "YNUamsYAAAAJ:EUQCXRtRnyEC",
       "titel": "Patients’ experience of shoulder disorders: a systematic review of qualitative studies for the OMERACT Shoulder Core Domain Set",
       "jahr": "2019",
-      "zitationen": 105,
+      "zitationen": 106,
       "cites_id": "4544768965190596172"
     },
     {
@@ -664,13 +657,6 @@
       "cites_id": "5291095370684333279"
     },
     {
-      "id": "YNUamsYAAAAJ:In6cVmBjs0IC",
-      "titel": "S.... Whiting, P.(2021). The prisma, 2020 statement: An updated guideline for reporting systematic reviews",
-      "jahr": null,
-      "zitationen": 93,
-      "cites_id": "12778266583748760841"
-    },
-    {
       "id": "YNUamsYAAAAJ:ghEM2AJqZyQC",
       "titel": "RoB 2: A revised Cochrane risk-of-bias tool for randomized trials",
       "jahr": "2019",
@@ -690,6 +676,13 @@
       "jahr": "2019",
       "zitationen": 91,
       "cites_id": "7797054890395425639"
+    },
+    {
+      "id": "YNUamsYAAAAJ:In6cVmBjs0IC",
+      "titel": "S.... Whiting, P.(2021). The prisma, 2020 statement: An updated guideline for reporting systematic reviews",
+      "jahr": null,
+      "zitationen": 90,
+      "cites_id": "12778266583748760841"
     },
     {
       "id": "YNUamsYAAAAJ:LkGwnXOMwfcC",
@@ -727,148 +720,257 @@
       "cites_id": "15967688918798018245"
     },
     {
-      "id": "YNUamsYAAAAJ:KWzIFqRkAKkC",
-      "titel": "Evaluation of tools used to assess adherence to PRISMA 2020 reveals inconsistent methods and poor tool implementability: part I of a systematic review",
-      "jahr": "2026",
-      "zitationen": 11,
-      "cites_id": "16130528523431406548"
-    },
-    {
-      "id": "YNUamsYAAAAJ:A8cqit5AE6sC",
-      "titel": "Evaluation of the replicability of systematic reviews with meta-analyses of the effects of health interventions",
-      "jahr": "2026",
-      "zitationen": 11,
-      "cites_id": "16274273190454514651"
-    },
-    {
-      "id": "YNUamsYAAAAJ:G1UMdFYMoxkC",
-      "titel": "Reproducibility of meta-analytic results in systematic reviews of interventions: meta-research study",
-      "jahr": "2025",
-      "zitationen": 10,
-      "cites_id": "8416400377211763199"
-    },
-    {
-      "id": "YNUamsYAAAAJ:hvmnpdAuIbkC",
-      "titel": "MATES: A tool for appraising the completeness with which a meta-analysis has been reported",
-      "jahr": "2025",
-      "zitationen": 5,
-      "cites_id": "5979919075897087334"
-    },
-    {
-      "id": "YNUamsYAAAAJ:c1e4I3QdEKYC",
-      "titel": "Intracranial Dotter angioplasty using Tenzing (Tenzingplasty) for acute ischemic stroke with underlying intracranial atherosclerotic disease",
-      "jahr": "2026",
-      "zitationen": 4,
-      "cites_id": "2897333764630673559"
-    },
-    {
-      "id": "YNUamsYAAAAJ:hQUaER0FWQ4C",
-      "titel": "Reporting Completeness of Systematic Reviews of Nutrition or Diet-Related Randomised Controlled Trials: A Meta-Research on Adherence to PRISMA Items",
-      "jahr": "2026",
-      "zitationen": 4,
-      "cites_id": "7806290896951233221"
-    },
-    {
-      "id": "YNUamsYAAAAJ:bVQMTfhMCi4C",
-      "titel": "An automated approach to improve clinical trial registration and to identify outcome changes on ClinicalTrials. gov",
-      "jahr": "2026",
-      "zitationen": 3,
-      "cites_id": "15962275373827517041"
-    },
-    {
-      "id": "YNUamsYAAAAJ:m4fbC6XIj1kC",
-      "titel": "Artificial intelligence tools for automating assessments of reporting guideline adherence: a protocol for a systematic review",
-      "jahr": "2026",
-      "zitationen": 2,
-      "cites_id": "961820994415694285"
-    },
-    {
-      "id": "YNUamsYAAAAJ:sJPMR1oEGYQC",
-      "titel": "Guidance for defining outcomes in clinical trials",
-      "jahr": "2026",
-      "zitationen": 1,
-      "cites_id": "4566167478027274051"
-    },
-    {
-      "id": "YNUamsYAAAAJ:H7nrzBkawXsC",
-      "titel": "PRISMA-trAIce: A Name Without Endorsement",
-      "jahr": "2026",
-      "zitationen": 1,
-      "cites_id": "11022908663448539340"
-    },
-    {
-      "id": "YNUamsYAAAAJ:nPT8s1NX_-sC",
-      "titel": "Discrepancies in reporting of study design and analysis methods between protocols and reports of interrupted time series (ITS) studies: a methodological study",
-      "jahr": "2026",
-      "zitationen": 1,
-      "cites_id": "3413712448724761321"
-    },
-    {
-      "id": "YNUamsYAAAAJ:t-hv7AR41mYC",
-      "titel": "Author adherence and experiences with PRISMA-P 2015: a cross-sectional study",
-      "jahr": "2026",
-      "zitationen": 1,
-      "cites_id": "11294540114812150229"
-    },
-    {
-      "id": "YNUamsYAAAAJ:R-LXmdHK_14C",
-      "titel": "An investigation of discrepancies in outcome reporting and selective reporting bias in interrupted time series studies of health interventions: a methodological study",
-      "jahr": "2026",
-      "zitationen": 1,
-      "cites_id": "13727118454132044069"
-    },
-    {
-      "id": "YNUamsYAAAAJ:sfnaS5RM6jYC",
-      "titel": "Evaluation of automated assessments of systematic review adherence to the PRISMA 2020 statement: study protocol",
-      "jahr": "2026",
-      "zitationen": 1,
-      "cites_id": "18136750342396502102"
-    },
-    {
-      "id": "YNUamsYAAAAJ:J3LtWjKFLicC",
-      "titel": "Effects of puberty suppression in young people (under 18 years) experiencing gender incongruence or dysphoria: systematic review and meta-analysis",
-      "jahr": "2026",
-      "zitationen": 0,
-      "cites_id": null
-    },
-    {
-      "id": "YNUamsYAAAAJ:qE4H1tSSYIIC",
-      "titel": "Time-lag reporting bias in interrupted time series studies: a methodological study",
-      "jahr": "2026",
-      "zitationen": 0,
-      "cites_id": null
-    },
-    {
-      "id": "YNUamsYAAAAJ:ifOnle78iJkC",
-      "titel": "Developing the PRISMA reporting guideline extension for rapid reviews: a scoping review to identify potential reporting items",
-      "jahr": "2026",
-      "zitationen": 0,
-      "cites_id": null
-    },
-    {
-      "id": "YNUamsYAAAAJ:aEW5N-EHWIMC",
-      "titel": "PRISMA 2020: strengthening transparency and usefulness of systematic reviews",
-      "jahr": "2026",
-      "zitationen": 0,
-      "cites_id": null
-    },
-    {
-      "id": "YNUamsYAAAAJ:g8uWPOAv7ggC",
-      "titel": "Artificial intelligence tools for automating assessment s of reporting guideline adherence: a protocol for a systemati c",
-      "jahr": "2026",
-      "zitationen": 0,
-      "cites_id": null
-    },
-    {
-      "id": "YNUamsYAAAAJ:QsKbpXNoaWkC",
-      "titel": "Development of a tool to assess the risk of bias in statistical simulation studies: study protocol",
-      "jahr": "2026",
-      "zitationen": 0,
-      "cites_id": null
+      "id": "YNUamsYAAAAJ:7PzlFSSx8tAC",
+      "titel": "Core domain and outcome measurement sets for shoulder pain trials are needed: systematic review of physical therapy trials",
+      "jahr": "2015",
+      "zitationen": 83,
+      "cites_id": "735543051733579344"
     }
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "neu",
+      "text": "New paper: Core domain and outcome measurement sets for shoulder pain trials are needed: systematic review of physical therapy trials",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-01T19:28:29Z"
+    },
+    {
+      "typ": "feier",
+      "text": "New paper!",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z",
+      "key": "nYNUamsYAAAAJ:7PzlFSSx8tAC"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Pham et al. 2026: \"A systematic review on translanguaging as a linguistic pe...\" -> \"The PRISMA 2020 statement: an updated guideline...\" (+486 more)",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Li et al. 2026: \"Mapping the Endogenous GLP-1-Appetite Response to Acute E...\" -> \"RoB 2: a revised tool for assessing risk of bia...\" (+127 more)",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+26 citations: PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+6 citations: Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015: elaboration and explanation",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+7 citations: Updated guidance for trusted systematic reviews: a new edition of the Cochrane Handbook for Systematic Reviews of Interventions",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+36 citations: PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+10 citations: PRISMA2020: An R package and Shiny app for producing PRISMA 2020-compliant flow diagrams, with interactivity for optimised digital transp...",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Schröder et al. 2026: \"Professionalisierungsansätze für inklusiv-digitalen Unter...\" -> \"& Moher, D.(2021). The PRISMA 2020 statement: a...\" (+50 more)",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+21 citations: Declaración PRISMA 2020: una guía actualizada para la publicación de revisiones sistemáticas",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+4 citations: Updating guidance for reporting systematic reviews: development of the PRISMA 2020 statement",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+4 citations: ROBIS: a new tool to assess risk of bias in systematic reviews was developed",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+5 citations: RoB 2: a revised tool for assessing risk of bias in randomised trials. BMJ 366: l4898",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+27 citations: The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71. Documento en línea",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: A revised tool for assessing risk of bias in randomized trials",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Assessing risk of bias due to missing results in a synthesis",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+5 citations: & Moher, D.(2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+11 citations: A declaração PRISMA 2020: diretriz atualizada para relatar revisões sistemáticas",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Preferred reporting items for systematic reviews and meta-analyses in ecology and evolutionary biology: a PRISMA extension",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+3 citations: Considering bias and conflicts of interest among the included studies",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. Syst Rev. 2021; 10: 89",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Splinting for carpal tunnel syndrome",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 372, n71 (2021)",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Manual therapy and exercise for adhesive capsulitis (frozen shoulder)",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: RoB 2: A revised tool for assessing risk of bias in randomised trials. BMJ, 366, Article l4898",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Dealing with effect size multiplicity in systematic reviews and meta-analyses",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: The problems with systematic reviews: a living systematic review",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis [last updated August 2024]",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ [Internet]. 2021 Mar 29 [cited 2023 Apr 30]; n71-1",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Electrotherapy modalities for adhesive capsulitis (frozen shoulder)",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+3 citations: Cochrane Handbook for Systematic Reviews of Interventions version 6.4 (updated August 2023)[Internet].[cited 2024 Apr 25]",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Available from https://www. cochrane. org/handbook",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+5 citations: Cochrane Handbook for Systematic Reviews of Interventions. Version 6.3. Cochrane; 2024",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: ROB-MEN: a tool to assess risk of bias due to missing evidence in network meta-analysis",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Effect of alcohol consumption on food energy intake: a systematic review and meta-analysis",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Reproducible research practices are underused in systematic reviews of biomedical interventions",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Patients' experience of shoulder disorders: a systematic review of qualitative studies for the OMERACT Shoulder Core Domain Set",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z"
+    },
+    {
+      "typ": "party",
+      "text": "+726 citations!",
+      "zeit": "2026-11-30T19:28:29Z",
+      "bis": "2026-12-02T19:28:29Z",
+      "key": "z2026-11-30T19:28:29Z"
+    },
     {
       "typ": "neu",
       "text": "New paper: RoB2: arevised toolforassessingriskofbiasinrandomisedtrials",
