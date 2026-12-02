@@ -678,6 +678,10 @@ def main():
             prof = parse_serpapi(load_json(Path(args.serpapi_fixture), {}))
         elif serpapi_key:
             plan = budget_plan(serpapi_budget(serpapi_key), now)
+            # Manueller Start oder neues Profil: immer abrufen, auch im Sparmodus
+            if not plan["run"] and (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+                                    or not state.get("pubs")):
+                plan = {**plan, "run": True, "grund": plan["grund"] + ", trotzdem abgerufen"}
             print(f"Quelle: SerpApi ({plan['grund']})")
             if not plan["run"]:
                 print("Lauf ausgelassen, um das Monatskontingent zu schonen. Anzeige bleibt unverändert.")
