@@ -310,17 +310,22 @@
   "zitationen": 887,
   "h_index": 18,
   "taeglich": {
-    "2026-12-02": 887
+    "2026-12-02": 887,
+    "2026-12-03": 887
   },
   "verlauf": [
     [
       "2026-12-02T17:23:32Z",
       887
+    ],
+    [
+      "2026-12-03T15:08:20Z",
+      887
     ]
   ],
   "events": [],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-02T17:23:32Z",
+  "letzter_erfolg": "2026-12-03T15:08:20Z",
   "pubdates": {},
   "scholar_citing_seen": [],
   "neueste_geprueft": null
