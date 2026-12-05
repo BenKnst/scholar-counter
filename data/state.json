@@ -3,17 +3,17 @@
   "pubs": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": {
       "titel": "Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",
-      "zitationen": 103,
+      "zitationen": 104,
       "jahr": "2022"
     },
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": {
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
-      "zitationen": 69,
+      "zitationen": 70,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
       "titel": "Patients’ Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
-      "zitationen": 62,
+      "zitationen": 64,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:_kc_bZDykSQC": {
@@ -23,7 +23,7 @@
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 43,
+      "zitationen": 45,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -78,7 +78,7 @@
     },
     "0lqC2iIAAAAJ:HDshCWvjkbEC": {
       "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "zitationen": 20,
+      "zitationen": 21,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
@@ -173,7 +173,7 @@
     },
     "0lqC2iIAAAAJ:bEWYMUwI8FkC": {
       "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
-      "zitationen": 5,
+      "zitationen": 6,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:QIV2ME_5wuYC": {
@@ -307,11 +307,12 @@
       "jahr": "2021"
     }
   },
-  "zitationen": 887,
+  "zitationen": 895,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
-    "2026-12-03": 887
+    "2026-12-03": 887,
+    "2026-12-05": 895
   },
   "verlauf": [
     [
@@ -321,11 +322,59 @@
     [
       "2026-12-03T15:08:20Z",
       887
+    ],
+    [
+      "2026-12-05T15:46:37Z",
+      895
     ]
   ],
-  "events": [],
+  "events": [
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss Uni...",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Patients' Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' opinions of generative artificial intelligence in the UK: An online survey",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "party",
+      "text": "+8 citations!",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z",
+      "key": "z2026-12-05T15:46:37Z"
+    }
+  ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-03T15:08:20Z",
+  "letzter_erfolg": "2026-12-05T15:46:37Z",
   "pubdates": {},
   "scholar_citing_seen": [],
   "neueste_geprueft": null

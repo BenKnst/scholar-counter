@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-03T15:08:20Z",
+  "aktualisiert": "2026-12-05T15:46:37Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 887,
-    "zitationen_5j": 882,
+    "zitationen": 895,
+    "zitationen_5j": 890,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -12,8 +12,8 @@
       "2022": 36,
       "2023": 68,
       "2024": 165,
-      "2025": 248,
-      "2026": 345
+      "2025": 249,
+      "2026": 352
     }
   },
   "h_countdown": {
@@ -25,22 +25,29 @@
       "id": "0lqC2iIAAAAJ:Se3iqnhoufwC",
       "titel": "Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",
       "jahr": "2022",
-      "zitationen": 103,
+      "zitationen": 104,
       "cites_id": "3007199696929868891,16820191009613830880"
     },
     {
       "id": "0lqC2iIAAAAJ:W7OEmFMy1HYC",
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
       "jahr": "2021",
-      "zitationen": 69,
+      "zitationen": 70,
       "cites_id": "5642935341936067340,7371601046133265178"
     },
     {
       "id": "0lqC2iIAAAAJ:kNdYIx-mwKoC",
       "titel": "Patients’ Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
       "jahr": "2023",
-      "zitationen": 62,
+      "zitationen": 64,
       "cites_id": "12043543055323467659"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
+      "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "jahr": "2025",
+      "zitationen": 45,
+      "cites_id": "14200263494548522599"
     },
     {
       "id": "0lqC2iIAAAAJ:_kc_bZDykSQC",
@@ -48,13 +55,6 @@
       "jahr": "2023",
       "zitationen": 45,
       "cites_id": "4529283311851755459"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
-      "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "jahr": "2025",
-      "zitationen": 43,
-      "cites_id": "14200263494548522599"
     },
     {
       "id": "0lqC2iIAAAAJ:0EnyYjriUFMC",
@@ -130,7 +130,7 @@
       "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
       "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
       "jahr": "2025",
-      "zitationen": 20,
+      "zitationen": 21,
       "cites_id": "12234286455605191323"
     },
     {
@@ -246,6 +246,13 @@
       "cites_id": "7692037414980358019"
     },
     {
+      "id": "0lqC2iIAAAAJ:bEWYMUwI8FkC",
+      "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "jahr": "2026",
+      "zitationen": 6,
+      "cites_id": "12174365287269176324"
+    },
+    {
       "id": "0lqC2iIAAAAJ:YFjsv_pBGBYC",
       "titel": "Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
       "jahr": "2026",
@@ -258,13 +265,6 @@
       "jahr": "2026",
       "zitationen": 5,
       "cites_id": "14108004957289682989"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:bEWYMUwI8FkC",
-      "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
-      "jahr": "2026",
-      "zitationen": 5,
-      "cites_id": "12174365287269176324"
     },
     {
       "id": "0lqC2iIAAAAJ:QIV2ME_5wuYC",
@@ -450,5 +450,49 @@
     }
   ],
   "zitierend_openalex": [],
-  "ereignisse": []
+  "ereignisse": [
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss Uni...",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Patients' Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' opinions of generative artificial intelligence in the UK: An online survey",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z"
+    },
+    {
+      "typ": "party",
+      "text": "+8 citations!",
+      "zeit": "2026-12-05T15:46:37Z",
+      "bis": "2026-12-07T15:46:37Z",
+      "key": "z2026-12-05T15:46:37Z"
+    }
+  ]
 }
