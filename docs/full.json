@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-06T15:47:46Z",
+  "aktualisiert": "2026-12-08T06:47:26Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 895,
-    "zitationen_5j": 890,
+    "zitationen": 899,
+    "zitationen_5j": 894,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -13,7 +13,7 @@
       "2023": 68,
       "2024": 165,
       "2025": 249,
-      "2026": 352
+      "2026": 356
     }
   },
   "h_countdown": {
@@ -39,8 +39,15 @@
       "id": "0lqC2iIAAAAJ:kNdYIx-mwKoC",
       "titel": "Patients’ Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
       "jahr": "2023",
-      "zitationen": 64,
+      "zitationen": 65,
       "cites_id": "12043543055323467659"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:_kc_bZDykSQC",
+      "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
+      "jahr": "2023",
+      "zitationen": 46,
+      "cites_id": "4529283311851755459"
     },
     {
       "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
@@ -48,13 +55,6 @@
       "jahr": "2025",
       "zitationen": 45,
       "cites_id": "14200263494548522599"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:_kc_bZDykSQC",
-      "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
-      "jahr": "2023",
-      "zitationen": 45,
-      "cites_id": "4529283311851755459"
     },
     {
       "id": "0lqC2iIAAAAJ:0EnyYjriUFMC",
@@ -246,6 +246,13 @@
       "cites_id": "7692037414980358019"
     },
     {
+      "id": "0lqC2iIAAAAJ:YFjsv_pBGBYC",
+      "titel": "Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
+      "jahr": "2026",
+      "zitationen": 6,
+      "cites_id": "3712019465029273180"
+    },
+    {
       "id": "0lqC2iIAAAAJ:bEWYMUwI8FkC",
       "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
       "jahr": "2026",
@@ -253,18 +260,18 @@
       "cites_id": "12174365287269176324"
     },
     {
-      "id": "0lqC2iIAAAAJ:YFjsv_pBGBYC",
-      "titel": "Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
-      "jahr": "2026",
-      "zitationen": 5,
-      "cites_id": "3712019465029273180"
-    },
-    {
       "id": "0lqC2iIAAAAJ:k_IJM867U9cC",
       "titel": "Mapping Existing Evidence on Physicians' and Patients' Experiences with GenAI in Clinical Communication and Documentation: A Rapid Review",
       "jahr": "2026",
       "zitationen": 5,
       "cites_id": "14108004957289682989"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:7PzlFSSx8tAC",
+      "titel": "Affordance trajectories and the usefulness of online records access among older adults in Sweden",
+      "jahr": "2024",
+      "zitationen": 4,
+      "cites_id": "17482116882701192057"
     },
     {
       "id": "0lqC2iIAAAAJ:QIV2ME_5wuYC",
@@ -323,13 +330,6 @@
       "cites_id": "4001622996692941442"
     },
     {
-      "id": "0lqC2iIAAAAJ:7PzlFSSx8tAC",
-      "titel": "Affordance trajectories and the usefulness of online records access among older adults in Sweden",
-      "jahr": "2024",
-      "zitationen": 3,
-      "cites_id": "17482116882701192057"
-    },
-    {
       "id": "0lqC2iIAAAAJ:iH-uZ7U-co4C",
       "titel": "A qualitative exploration of ethical aspects of using AI in Parkinson disease: patient panel study",
       "jahr": "2026",
@@ -370,6 +370,13 @@
       "jahr": "2025",
       "zitationen": 1,
       "cites_id": "8113147929939137861"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:RGFaLdJalmkC",
+      "titel": "Age-Related Differences in the Reasons for Reading Patient-Accessible Electronic Health Records: Cross-Sectional Analysis of a National Survey of Swedish Users",
+      "jahr": "2026",
+      "zitationen": 0,
+      "cites_id": null
     },
     {
       "id": "0lqC2iIAAAAJ:O3NaXMp0MMsC",
@@ -451,6 +458,50 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "neu",
+      "text": "New paper: Age-Related Differences in the Reasons for Reading Patient-Accessible Electronic Health Records: Cross-Sectional Analysis of a National S...",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-09T06:47:26Z"
+    },
+    {
+      "typ": "feier",
+      "text": "New paper!",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z",
+      "key": "n0lqC2iIAAAAJ:RGFaLdJalmkC"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Patients' Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Affordance trajectories and the usefulness of online records access among older adults in Sweden",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "party",
+      "text": "+4 citations!",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z",
+      "key": "z2026-12-08T06:47:26Z"
+    },
     {
       "typ": "zitiert",
       "text": "+1 citation: Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",

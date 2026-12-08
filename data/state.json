@@ -13,12 +13,12 @@
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
       "titel": "Patients’ Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
-      "zitationen": 64,
+      "zitationen": 65,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:_kc_bZDykSQC": {
       "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
-      "zitationen": 45,
+      "zitationen": 46,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
@@ -163,7 +163,7 @@
     },
     "0lqC2iIAAAAJ:YFjsv_pBGBYC": {
       "titel": "Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
-      "zitationen": 5,
+      "zitationen": 6,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:k_IJM867U9cC": {
@@ -218,7 +218,7 @@
     },
     "0lqC2iIAAAAJ:7PzlFSSx8tAC": {
       "titel": "Affordance trajectories and the usefulness of online records access among older adults in Sweden",
-      "zitationen": 3,
+      "zitationen": 4,
       "jahr": "2024"
     },
     "0lqC2iIAAAAJ:iH-uZ7U-co4C": {
@@ -305,15 +305,21 @@
       "titel": "The Psychology of Anxiety & Pain in Fibromyalgia",
       "zitationen": 0,
       "jahr": "2021"
+    },
+    "0lqC2iIAAAAJ:RGFaLdJalmkC": {
+      "titel": "Age-Related Differences in the Reasons for Reading Patient-Accessible Electronic Health Records: Cross-Sectional Analysis of a National Survey of Swedish Users",
+      "zitationen": 0,
+      "jahr": "2026"
     }
   },
-  "zitationen": 895,
+  "zitationen": 899,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
     "2026-12-03": 887,
     "2026-12-05": 895,
-    "2026-12-06": 895
+    "2026-12-06": 895,
+    "2026-12-08": 899
   },
   "verlauf": [
     [
@@ -331,6 +337,10 @@
     [
       "2026-12-06T15:47:46Z",
       895
+    ],
+    [
+      "2026-12-08T06:47:26Z",
+      899
     ]
   ],
   "events": [
@@ -376,10 +386,54 @@
       "zeit": "2026-12-05T15:46:37Z",
       "bis": "2026-12-07T15:46:37Z",
       "key": "z2026-12-05T15:46:37Z"
+    },
+    {
+      "typ": "neu",
+      "text": "New paper: Age-Related Differences in the Reasons for Reading Patient-Accessible Electronic Health Records: Cross-Sectional Analysis of a National S...",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-09T06:47:26Z"
+    },
+    {
+      "typ": "feier",
+      "text": "New paper!",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z",
+      "key": "n0lqC2iIAAAAJ:RGFaLdJalmkC"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Patients' Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Affordance trajectories and the usefulness of online records access among older adults in Sweden",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z"
+    },
+    {
+      "typ": "party",
+      "text": "+4 citations!",
+      "zeit": "2026-12-08T06:47:26Z",
+      "bis": "2026-12-10T06:47:26Z",
+      "key": "z2026-12-08T06:47:26Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-06T15:47:46Z",
+  "letzter_erfolg": "2026-12-08T06:47:26Z",
   "pubdates": {},
   "scholar_citing_seen": [],
   "neueste_geprueft": null
