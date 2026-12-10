@@ -320,13 +320,10 @@
     "2026-12-05": 895,
     "2026-12-06": 895,
     "2026-12-08": 899,
-    "2026-12-09": 899
+    "2026-12-09": 899,
+    "2026-12-10": 899
   },
   "verlauf": [
-    [
-      "2026-12-02T17:23:32Z",
-      887
-    ],
     [
       "2026-12-03T15:08:20Z",
       887
@@ -345,6 +342,10 @@
     ],
     [
       "2026-12-09T21:19:36Z",
+      899
+    ],
+    [
+      "2026-12-10T23:04:23Z",
       899
     ]
   ],
@@ -438,8 +439,14 @@
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-09T21:19:36Z",
-  "pubdates": {},
+  "letzter_erfolg": "2026-12-10T23:04:23Z",
+  "pubdates": {
+    "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
+    "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
+    "0lqC2iIAAAAJ:kNdYIx-mwKoC": "2023-06-30",
+    "0lqC2iIAAAAJ:GnPB-g6toBAC": "2025-11",
+    "0lqC2iIAAAAJ:HDshCWvjkbEC": "2025-07"
+  },
   "scholar_citing_seen": [],
   "neueste_geprueft": null
 }
