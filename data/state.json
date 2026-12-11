@@ -8,7 +8,7 @@
     },
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": {
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
-      "zitationen": 70,
+      "zitationen": 71,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
@@ -23,7 +23,7 @@
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 45,
+      "zitationen": 46,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -183,7 +183,7 @@
     },
     "0lqC2iIAAAAJ:BqipwSGYUEgC": {
       "titel": "Patient and Family Perspectives on Generative AI Tools in Rare Diseases: Exploratory Mixed Methods Online Survey",
-      "zitationen": 3,
+      "zitationen": 4,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:r0BpntZqJG4C": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 899,
+  "zitationen": 902,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -321,13 +321,10 @@
     "2026-12-06": 895,
     "2026-12-08": 899,
     "2026-12-09": 899,
-    "2026-12-10": 899
+    "2026-12-10": 899,
+    "2026-12-11": 902
   },
   "verlauf": [
-    [
-      "2026-12-03T15:08:20Z",
-      887
-    ],
     [
       "2026-12-05T15:46:37Z",
       895
@@ -347,6 +344,10 @@
     [
       "2026-12-10T23:04:23Z",
       899
+    ],
+    [
+      "2026-12-11T23:43:30Z",
+      902
     ]
   ],
   "events": [
@@ -436,17 +437,71 @@
       "zeit": "2026-12-08T06:47:26Z",
       "bis": "2026-12-10T06:47:26Z",
       "key": "z2026-12-08T06:47:26Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Rahmawati et al. 2027: \"The Role and Clinical Effectiveness of Artificial Intelli...\" -> \"Machine Learning in Clinical Psychology and Psy...\"",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Gajderowicz et al. 2026: \"Artificial intelligence for social work: a scoping review\" -> \"General practitioners' adoption of generative a...\"",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Kim et al. 2026: \"Health-Related Generative AI Use Alongside and Beyond Pro...\" -> \"Patient and Family Perspectives on Generative A...\"",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z"
+    },
+    {
+      "typ": "party",
+      "text": "+3 citations!",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z",
+      "key": "z2026-12-11T23:43:30Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-10T23:04:23Z",
+  "letzter_erfolg": "2026-12-11T23:43:30Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": "2023-06-30",
     "0lqC2iIAAAAJ:GnPB-g6toBAC": "2025-11",
-    "0lqC2iIAAAAJ:HDshCWvjkbEC": "2025-07"
+    "0lqC2iIAAAAJ:HDshCWvjkbEC": "2025-07",
+    "0lqC2iIAAAAJ:hC7cP41nSMkC": "2025-02-20",
+    "0lqC2iIAAAAJ:TQgYirikUcIC": "2025-07-22",
+    "0lqC2iIAAAAJ:ZeXyd9-uunAC": "2025-01-03",
+    "0lqC2iIAAAAJ:R3hNpaxXUhUC": "2025-08-08",
+    "0lqC2iIAAAAJ:mB3voiENLucC": "2025-06"
   },
-  "scholar_citing_seen": [],
+  "scholar_citing_seen": [
+    "3tsFlVbQ8isJ",
+    "92oWyULoZQwJ",
+    "BZE_DLqulPsJ",
+    "D15oaDAzEmsJ",
+    "J5h3vvtYMdgJ",
+    "KchHbVilEHwJ",
+    "KyCzwBW8UE4J",
+    "N1FtYUxr9UgJ",
+    "NKnB16B_x8AJ",
+    "R80QuSj0qsgJ",
+    "ZaJEwX3okAwJ",
+    "a-OpWv2-tR8J",
+    "a0KGHF4GQ4IJ",
+    "aLnd0o_JHR0J",
+    "aTdXRnAbfccJ",
+    "bO_9xh--3skJ",
+    "c7uDKrmu1MUJ",
+    "chBl2EYV2poJ",
+    "hJnew5RlU_cJ",
+    "v-ztx2hUILoJ",
+    "wRnhglBWSjgJ",
+    "zUWuxQS8ED8J",
+    "zZKeaJRv9TUJ"
+  ],
   "neueste_geprueft": null
 }

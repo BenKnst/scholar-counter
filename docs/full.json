@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-10T23:04:23Z",
+  "aktualisiert": "2026-12-11T23:43:30Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 899,
-    "zitationen_5j": 894,
+    "zitationen": 902,
+    "zitationen_5j": 896,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -13,7 +13,7 @@
       "2023": 68,
       "2024": 165,
       "2025": 249,
-      "2026": 356
+      "2026": 358
     }
   },
   "h_countdown": {
@@ -32,7 +32,7 @@
       "id": "0lqC2iIAAAAJ:W7OEmFMy1HYC",
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
       "jahr": "2021",
-      "zitationen": 70,
+      "zitationen": 71,
       "cites_id": "5642935341936067340,7371601046133265178"
     },
     {
@@ -43,18 +43,18 @@
       "cites_id": "12043543055323467659"
     },
     {
+      "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
+      "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "jahr": "2025",
+      "zitationen": 46,
+      "cites_id": "14200263494548522599"
+    },
+    {
       "id": "0lqC2iIAAAAJ:_kc_bZDykSQC",
       "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
       "jahr": "2023",
       "zitationen": 46,
       "cites_id": "4529283311851755459"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
-      "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "jahr": "2025",
-      "zitationen": 45,
-      "cites_id": "14200263494548522599"
     },
     {
       "id": "0lqC2iIAAAAJ:0EnyYjriUFMC",
@@ -267,6 +267,13 @@
       "cites_id": "14108004957289682989"
     },
     {
+      "id": "0lqC2iIAAAAJ:BqipwSGYUEgC",
+      "titel": "Patient and Family Perspectives on Generative AI Tools in Rare Diseases: Exploratory Mixed Methods Online Survey",
+      "jahr": "2026",
+      "zitationen": 4,
+      "cites_id": "15147705226633514388"
+    },
+    {
       "id": "0lqC2iIAAAAJ:7PzlFSSx8tAC",
       "titel": "Affordance trajectories and the usefulness of online records access among older adults in Sweden",
       "jahr": "2024",
@@ -279,13 +286,6 @@
       "jahr": "2024",
       "zitationen": 4,
       "cites_id": "6290464147008058033"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:BqipwSGYUEgC",
-      "titel": "Patient and Family Perspectives on Generative AI Tools in Rare Diseases: Exploratory Mixed Methods Online Survey",
-      "jahr": "2026",
-      "zitationen": 3,
-      "cites_id": "15147705226633514388"
     },
     {
       "id": "0lqC2iIAAAAJ:r0BpntZqJG4C",
@@ -458,6 +458,31 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Rahmawati et al. 2027: \"The Role and Clinical Effectiveness of Artificial Intelli...\" -> \"Machine Learning in Clinical Psychology and Psy...\"",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Gajderowicz et al. 2026: \"Artificial intelligence for social work: a scoping review\" -> \"General practitioners' adoption of generative a...\"",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Kim et al. 2026: \"Health-Related Generative AI Use Alongside and Beyond Pro...\" -> \"Patient and Family Perspectives on Generative A...\"",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z"
+    },
+    {
+      "typ": "party",
+      "text": "+3 citations!",
+      "zeit": "2026-12-11T23:43:30Z",
+      "bis": "2026-12-13T23:43:30Z",
+      "key": "z2026-12-11T23:43:30Z"
+    },
     {
       "typ": "neu",
       "text": "New paper: Age-Related Differences in the Reasons for Reading Patient-Accessible Electronic Health Records: Cross-Sectional Analysis of a National S...",
