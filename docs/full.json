@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-12T22:27:18Z",
+  "aktualisiert": "2026-12-13T21:54:37Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 902,
-    "zitationen_5j": 896,
+    "zitationen": 905,
+    "zitationen_5j": 899,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -13,7 +13,7 @@
       "2023": 68,
       "2024": 165,
       "2025": 249,
-      "2026": 358
+      "2026": 361
     }
   },
   "h_countdown": {
@@ -46,7 +46,7 @@
       "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
       "jahr": "2025",
-      "zitationen": 46,
+      "zitationen": 49,
       "cites_id": "14200263494548522599"
     },
     {
@@ -458,6 +458,19 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Szepesi et al. 2026: \"Expected Versus Desired Artificial Intelligence in Family...\" -> \"General practitioners' adoption of generative a...\" (+2 more)",
+      "zeit": "2026-12-13T21:54:37Z",
+      "bis": "2026-12-15T21:54:37Z"
+    },
+    {
+      "typ": "party",
+      "text": "+3 citations!",
+      "zeit": "2026-12-13T21:54:37Z",
+      "bis": "2026-12-15T21:54:37Z",
+      "key": "z2026-12-13T21:54:37Z"
+    },
     {
       "typ": "zitiert_in",
       "text": "Cited by Rahmawati et al. 2027: \"The Role and Clinical Effectiveness of Artificial Intelli...\" -> \"Machine Learning in Clinical Psychology and Psy...\"",

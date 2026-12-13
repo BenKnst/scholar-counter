@@ -23,7 +23,7 @@
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 46,
+      "zitationen": 49,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 902,
+  "zitationen": 905,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -323,13 +323,10 @@
     "2026-12-09": 899,
     "2026-12-10": 899,
     "2026-12-11": 902,
-    "2026-12-12": 902
+    "2026-12-12": 902,
+    "2026-12-13": 905
   },
   "verlauf": [
-    [
-      "2026-12-05T15:46:37Z",
-      895
-    ],
     [
       "2026-12-06T15:47:46Z",
       895
@@ -353,6 +350,10 @@
     [
       "2026-12-12T22:27:18Z",
       902
+    ],
+    [
+      "2026-12-13T21:54:37Z",
+      905
     ]
   ],
   "events": [
@@ -467,10 +468,23 @@
       "zeit": "2026-12-11T23:43:30Z",
       "bis": "2026-12-13T23:43:30Z",
       "key": "z2026-12-11T23:43:30Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Szepesi et al. 2026: \"Expected Versus Desired Artificial Intelligence in Family...\" -> \"General practitioners' adoption of generative a...\" (+2 more)",
+      "zeit": "2026-12-13T21:54:37Z",
+      "bis": "2026-12-15T21:54:37Z"
+    },
+    {
+      "typ": "party",
+      "text": "+3 citations!",
+      "zeit": "2026-12-13T21:54:37Z",
+      "bis": "2026-12-15T21:54:37Z",
+      "key": "z2026-12-13T21:54:37Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-12T22:27:18Z",
+  "letzter_erfolg": "2026-12-13T21:54:37Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -481,14 +495,21 @@
     "0lqC2iIAAAAJ:TQgYirikUcIC": "2025-07-22",
     "0lqC2iIAAAAJ:ZeXyd9-uunAC": "2025-01-03",
     "0lqC2iIAAAAJ:R3hNpaxXUhUC": "2025-08-08",
-    "0lqC2iIAAAAJ:mB3voiENLucC": "2025-06"
+    "0lqC2iIAAAAJ:mB3voiENLucC": "2025-06",
+    "0lqC2iIAAAAJ:YFjsv_pBGBYC": "2026-07-01",
+    "0lqC2iIAAAAJ:bEWYMUwI8FkC": "2026-04-29",
+    "0lqC2iIAAAAJ:k_IJM867U9cC": "2026-05-21",
+    "0lqC2iIAAAAJ:BqipwSGYUEgC": "2026-07-24",
+    "0lqC2iIAAAAJ:r0BpntZqJG4C": "2026-06"
   },
   "scholar_citing_seen": [
     "3tsFlVbQ8isJ",
     "92oWyULoZQwJ",
     "BZE_DLqulPsJ",
+    "BqkABDWjxYkJ",
     "D15oaDAzEmsJ",
     "J5h3vvtYMdgJ",
+    "K2WnuhR9HxkJ",
     "KchHbVilEHwJ",
     "KyCzwBW8UE4J",
     "N1FtYUxr9UgJ",
