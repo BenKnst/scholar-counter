@@ -324,13 +324,10 @@
     "2026-12-10": 899,
     "2026-12-11": 902,
     "2026-12-12": 902,
-    "2026-12-13": 905
+    "2026-12-13": 905,
+    "2026-12-15": 905
   },
   "verlauf": [
-    [
-      "2026-12-06T15:47:46Z",
-      895
-    ],
     [
       "2026-12-08T06:47:26Z",
       899
@@ -353,6 +350,10 @@
     ],
     [
       "2026-12-13T21:54:37Z",
+      905
+    ],
+    [
+      "2026-12-15T02:07:18Z",
       905
     ]
   ],
@@ -484,7 +485,7 @@
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-13T21:54:37Z",
+  "letzter_erfolg": "2026-12-15T02:07:18Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -500,7 +501,12 @@
     "0lqC2iIAAAAJ:bEWYMUwI8FkC": "2026-04-29",
     "0lqC2iIAAAAJ:k_IJM867U9cC": "2026-05-21",
     "0lqC2iIAAAAJ:BqipwSGYUEgC": "2026-07-24",
-    "0lqC2iIAAAAJ:r0BpntZqJG4C": "2026-06"
+    "0lqC2iIAAAAJ:r0BpntZqJG4C": "2026-06",
+    "0lqC2iIAAAAJ:j3f4tGmQtD8C": "2026-04",
+    "0lqC2iIAAAAJ:4JMBOYKVnBMC": "2026-02-13",
+    "0lqC2iIAAAAJ:e5wmG9Sq2KIC": "2025-08-07",
+    "0lqC2iIAAAAJ:-f6ydRqryjwC": "2025",
+    "0lqC2iIAAAAJ:iH-uZ7U-co4C": "2026-04-28"
   },
   "scholar_citing_seen": [
     "3tsFlVbQ8isJ",
