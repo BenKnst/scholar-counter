@@ -23,7 +23,7 @@
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 49,
+      "zitationen": 50,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -83,7 +83,7 @@
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
       "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
-      "zitationen": 20,
+      "zitationen": 21,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:M3ejUd6NZC8C": {
@@ -153,7 +153,7 @@
     },
     "0lqC2iIAAAAJ:R3hNpaxXUhUC": {
       "titel": "Health Care Professionals’ Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Scoping Review",
-      "zitationen": 7,
+      "zitationen": 8,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:mB3voiENLucC": {
@@ -193,7 +193,7 @@
     },
     "0lqC2iIAAAAJ:j3f4tGmQtD8C": {
       "titel": "Use of ambient AI scribe in physicians’ clinical documentation: a protocol for a systematic review on effectiveness, efficiency, and satisfaction",
-      "zitationen": 3,
+      "zitationen": 4,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:4JMBOYKVnBMC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 905,
+  "zitationen": 909,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -325,7 +325,8 @@
     "2026-12-11": 902,
     "2026-12-12": 902,
     "2026-12-13": 905,
-    "2026-12-15": 905
+    "2026-12-15": 905,
+    "2026-12-16": 909
   },
   "verlauf": [
     [
@@ -355,6 +356,10 @@
     [
       "2026-12-15T02:07:18Z",
       905
+    ],
+    [
+      "2026-12-16T02:28:19Z",
+      909
     ]
   ],
   "events": [
@@ -482,10 +487,41 @@
       "zeit": "2026-12-13T21:54:37Z",
       "bis": "2026-12-15T21:54:37Z",
       "key": "z2026-12-13T21:54:37Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Smålander 2026: \"Journaliska: En genrestudie av journalanteckningar\" -> \"Impact of Patient Online Record Access on Docum...\"",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Shahid 2027: \"Assessing the Reliability and Accuracy of Human-AI Collab...\" -> \"Health Care Professionals' Experiences and Opin...\"",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Use of ambient AI scribe in physicians' clinical documentation: a protocol for a systematic review on effectiveness, efficiency, and sati...",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "party",
+      "text": "+4 citations!",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z",
+      "key": "z2026-12-16T02:28:19Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-15T02:07:18Z",
+  "letzter_erfolg": "2026-12-16T02:28:19Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -506,21 +542,35 @@
     "0lqC2iIAAAAJ:4JMBOYKVnBMC": "2026-02-13",
     "0lqC2iIAAAAJ:e5wmG9Sq2KIC": "2025-08-07",
     "0lqC2iIAAAAJ:-f6ydRqryjwC": "2025",
-    "0lqC2iIAAAAJ:iH-uZ7U-co4C": "2026-04-28"
+    "0lqC2iIAAAAJ:iH-uZ7U-co4C": "2026-04-28",
+    "0lqC2iIAAAAJ:_Qo2XoVZTnwC": "2025-10-02",
+    "0lqC2iIAAAAJ:ns9cj8rnVeAC": "2026-11-13",
+    "0lqC2iIAAAAJ:hMod-77fHWUC": "2026-06",
+    "0lqC2iIAAAAJ:hFOr9nPyWt4C": "2025",
+    "0lqC2iIAAAAJ:RGFaLdJalmkC": "2026-12-03"
   },
   "scholar_citing_seen": [
+    "0Yb6nBvGaRQJ",
     "3tsFlVbQ8isJ",
+    "4UT0QhHq6SwJ",
+    "8_X8dYJ-3NYJ",
     "92oWyULoZQwJ",
     "BZE_DLqulPsJ",
+    "BjRIc5imUvUJ",
     "BqkABDWjxYkJ",
     "D15oaDAzEmsJ",
+    "E4MKXAn6vsoJ",
+    "Ek_wefl7fOgJ",
     "J5h3vvtYMdgJ",
     "K2WnuhR9HxkJ",
+    "K2b3WMShiisJ",
     "KchHbVilEHwJ",
     "KyCzwBW8UE4J",
     "N1FtYUxr9UgJ",
     "NKnB16B_x8AJ",
     "R80QuSj0qsgJ",
+    "S4616tnem8YJ",
+    "Xqs-0Tcg81cJ",
     "ZaJEwX3okAwJ",
     "a-OpWv2-tR8J",
     "a0KGHF4GQ4IJ",
@@ -529,9 +579,17 @@
     "bO_9xh--3skJ",
     "c7uDKrmu1MUJ",
     "chBl2EYV2poJ",
+    "dCAmrhS_GgwJ",
     "hJnew5RlU_cJ",
+    "rGG0nrldThEJ",
+    "s7ve8OLuhxcJ",
+    "utZAFgYqe6gJ",
     "v-ztx2hUILoJ",
     "wRnhglBWSjgJ",
+    "waLJokls8hQJ",
+    "x_oKYZ8O_IUJ",
+    "yJDBxVAaXuIJ",
+    "yixPAuPXyY8J",
     "zUWuxQS8ED8J",
     "zZKeaJRv9TUJ"
   ],

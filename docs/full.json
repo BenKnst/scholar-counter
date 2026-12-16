@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-15T02:07:18Z",
+  "aktualisiert": "2026-12-16T02:28:19Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 905,
-    "zitationen_5j": 899,
+    "zitationen": 909,
+    "zitationen_5j": 903,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -12,8 +12,8 @@
       "2022": 36,
       "2023": 68,
       "2024": 165,
-      "2025": 249,
-      "2026": 361
+      "2025": 243,
+      "2026": 370
     }
   },
   "h_countdown": {
@@ -46,7 +46,7 @@
       "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
       "jahr": "2025",
-      "zitationen": 49,
+      "zitationen": 50,
       "cites_id": "14200263494548522599"
     },
     {
@@ -137,7 +137,7 @@
       "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
       "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
       "jahr": "2025",
-      "zitationen": 20,
+      "zitationen": 21,
       "cites_id": "11115562960752526684"
     },
     {
@@ -211,6 +211,13 @@
       "cites_id": "7953052742669945755"
     },
     {
+      "id": "0lqC2iIAAAAJ:R3hNpaxXUhUC",
+      "titel": "Health Care Professionals’ Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Scoping Review",
+      "jahr": "2025",
+      "zitationen": 8,
+      "cites_id": "3523094258301616241"
+    },
+    {
       "id": "0lqC2iIAAAAJ:4DMP91E08xMC",
       "titel": "Mapping Patients’ Online Record Access Worldwide: Preliminary Results from an International Survey of Healthcare Experts",
       "jahr": "2024",
@@ -230,13 +237,6 @@
       "jahr": "2023",
       "zitationen": 8,
       "cites_id": "4927340430514024603"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:R3hNpaxXUhUC",
-      "titel": "Health Care Professionals’ Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Scoping Review",
-      "jahr": "2025",
-      "zitationen": 7,
-      "cites_id": "3523094258301616241"
     },
     {
       "id": "0lqC2iIAAAAJ:mB3voiENLucC",
@@ -274,6 +274,13 @@
       "cites_id": "15147705226633514388"
     },
     {
+      "id": "0lqC2iIAAAAJ:j3f4tGmQtD8C",
+      "titel": "Use of ambient AI scribe in physicians’ clinical documentation: a protocol for a systematic review on effectiveness, efficiency, and satisfaction",
+      "jahr": "2026",
+      "zitationen": 4,
+      "cites_id": "5384399115792236188"
+    },
+    {
       "id": "0lqC2iIAAAAJ:7PzlFSSx8tAC",
       "titel": "Affordance trajectories and the usefulness of online records access among older adults in Sweden",
       "jahr": "2024",
@@ -293,13 +300,6 @@
       "jahr": "2026",
       "zitationen": 3,
       "cites_id": "3840689118273131312"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:j3f4tGmQtD8C",
-      "titel": "Use of ambient AI scribe in physicians’ clinical documentation: a protocol for a systematic review on effectiveness, efficiency, and satisfaction",
-      "jahr": "2026",
-      "zitationen": 3,
-      "cites_id": "5384399115792236188"
     },
     {
       "id": "0lqC2iIAAAAJ:4JMBOYKVnBMC",
@@ -458,6 +458,37 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Smålander 2026: \"Journaliska: En genrestudie av journalanteckningar\" -> \"Impact of Patient Online Record Access on Docum...\"",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Shahid 2027: \"Assessing the Reliability and Accuracy of Human-AI Collab...\" -> \"Health Care Professionals' Experiences and Opin...\"",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Use of ambient AI scribe in physicians' clinical documentation: a protocol for a systematic review on effectiveness, efficiency, and sati...",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z"
+    },
+    {
+      "typ": "party",
+      "text": "+4 citations!",
+      "zeit": "2026-12-16T02:28:19Z",
+      "bis": "2026-12-18T02:28:19Z",
+      "key": "z2026-12-16T02:28:19Z"
+    },
     {
       "typ": "zitiert_in",
       "text": "Cited by Szepesi et al. 2026: \"Expected Versus Desired Artificial Intelligence in Family...\" -> \"General practitioners' adoption of generative a...\" (+2 more)",
