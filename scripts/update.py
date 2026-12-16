@@ -35,6 +35,7 @@ FULL = ROOT / "docs" / "full.json"
 
 TICKER_MAX = 6          # so viele Laufschrift-Meldungen hoechstens gleichzeitig
 TITLE_MAX = 140         # Titel fuer die Uhr kuerzen (Speicher + Lesbarkeit)
+CITING_MAX = 300        # Titel der zitierenden Paper: praktisch vollstaendig
 EVENT_KEEP_DAYS = 60    # Ereignisse so lange in full.json behalten
 
 
@@ -344,7 +345,7 @@ def fetch_citing_scholar(api_key: str, cites_id: str, seen: set, n: int = 10) ->
 def cited_by_text(citing: dict, own_title: str, extra: int) -> str:
     """Variante C: 'Cited by Müller et al. 2026: "Zitierendes…" -> "Eigenes…"'"""
     head = "Cited by " + " ".join(x for x in (citing.get("wer"), citing.get("jahr")) if x)
-    txt = f'{head}: "{clean_title(citing["titel"], 60)}" -> "{clean_title(own_title, 50)}"'
+    txt = f'{head}: "{clean_title(citing["titel"], CITING_MAX)}" -> "{clean_title(own_title, 50)}"'
     if extra > 0:
         txt += f" (+{extra} more)"
     return txt
@@ -525,7 +526,7 @@ def update(cfg: dict, state: dict, prof: dict, citing: list, now: dt.datetime,
         if seen_citing:  # beim ersten OpenAlex-Lauf nur merken, nicht melden
             for w in citing:
                 if w["id"] not in seen_citing:
-                    add_event("zitiert_in", "Cited in: " + clean_title(w["titel"]),
+                    add_event("zitiert_in", "Cited in: " + clean_title(w["titel"], CITING_MAX),
                               cfg.get("new_citation_hours", 48))
         seen_citing |= {w["id"] for w in citing}
 
