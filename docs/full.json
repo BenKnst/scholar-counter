@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-17T13:25:30Z",
+  "aktualisiert": "2026-12-17T19:47:21Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 909,
-    "zitationen_5j": 903,
+    "zitationen": 911,
+    "zitationen_5j": 904,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -13,7 +13,7 @@
       "2023": 68,
       "2024": 165,
       "2025": 243,
-      "2026": 370
+      "2026": 371
     }
   },
   "h_countdown": {
@@ -113,6 +113,13 @@
       "cites_id": "2358699300508183563"
     },
     {
+      "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
+      "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
+      "jahr": "2025",
+      "zitationen": 22,
+      "cites_id": "12234286455605191323"
+    },
+    {
       "id": "0lqC2iIAAAAJ:4TOpqqG69KYC",
       "titel": "Benchmarking usability of patient portals in Estonia, Finland, Norway, and Sweden",
       "jahr": "2024",
@@ -125,13 +132,6 @@
       "jahr": "2021",
       "zitationen": 22,
       "cites_id": "8794984168369011554"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
-      "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "jahr": "2025",
-      "zitationen": 21,
-      "cites_id": "12234286455605191323"
     },
     {
       "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
@@ -239,6 +239,13 @@
       "cites_id": "4927340430514024603"
     },
     {
+      "id": "0lqC2iIAAAAJ:bEWYMUwI8FkC",
+      "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "jahr": "2026",
+      "zitationen": 7,
+      "cites_id": "12174365287269176324"
+    },
+    {
       "id": "0lqC2iIAAAAJ:mB3voiENLucC",
       "titel": "Prevalence and types of errors in the electronic health record: protocol for a mixed systematic review",
       "jahr": "2025",
@@ -251,13 +258,6 @@
       "jahr": "2026",
       "zitationen": 6,
       "cites_id": "3712019465029273180"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:bEWYMUwI8FkC",
-      "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
-      "jahr": "2026",
-      "zitationen": 6,
-      "cites_id": "12174365287269176324"
     },
     {
       "id": "0lqC2iIAAAAJ:k_IJM867U9cC",
@@ -458,6 +458,25 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Gunasekera et al. 2026: \"From principles to measurement: a risk-proportionate, evidence-weighted framework for assessing bias and explainability readiness of healthcare AI in the United ...\" -> \"General practitioners' opinions of generative a...\"",
+      "zeit": "2026-12-17T19:47:21Z",
+      "bis": "2026-12-19T19:47:21Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Alkhouri 2026: \"The role of artificial intelligence in spirituality and mental health\" -> \"Errors in AI-transformed patient-centered menta...\"",
+      "zeit": "2026-12-17T19:47:21Z",
+      "bis": "2026-12-19T19:47:21Z"
+    },
+    {
+      "typ": "party",
+      "text": "+2 citations!",
+      "zeit": "2026-12-17T19:47:21Z",
+      "bis": "2026-12-19T19:47:21Z",
+      "key": "z2026-12-17T19:47:21Z"
+    },
     {
       "typ": "zitiert",
       "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",

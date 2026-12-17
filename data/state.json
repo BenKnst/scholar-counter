@@ -78,7 +78,7 @@
     },
     "0lqC2iIAAAAJ:HDshCWvjkbEC": {
       "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "zitationen": 21,
+      "zitationen": 22,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
@@ -173,7 +173,7 @@
     },
     "0lqC2iIAAAAJ:bEWYMUwI8FkC": {
       "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
-      "zitationen": 6,
+      "zitationen": 7,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:QIV2ME_5wuYC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 909,
+  "zitationen": 911,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -327,7 +327,7 @@
     "2026-12-13": 905,
     "2026-12-15": 905,
     "2026-12-16": 909,
-    "2026-12-17": 909
+    "2026-12-17": 911
   },
   "verlauf": [
     [
@@ -369,6 +369,10 @@
     [
       "2026-12-17T13:25:30Z",
       909
+    ],
+    [
+      "2026-12-17T19:47:21Z",
+      911
     ]
   ],
   "events": [
@@ -527,10 +531,29 @@
       "zeit": "2026-12-16T02:28:19Z",
       "bis": "2026-12-18T02:28:19Z",
       "key": "z2026-12-16T02:28:19Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Gunasekera et al. 2026: \"From principles to measurement: a risk-proportionate, evidence-weighted framework for assessing bias and explainability readiness of healthcare AI in the United ...\" -> \"General practitioners' opinions of generative a...\"",
+      "zeit": "2026-12-17T19:47:21Z",
+      "bis": "2026-12-19T19:47:21Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Alkhouri 2026: \"The role of artificial intelligence in spirituality and mental health\" -> \"Errors in AI-transformed patient-centered menta...\"",
+      "zeit": "2026-12-17T19:47:21Z",
+      "bis": "2026-12-19T19:47:21Z"
+    },
+    {
+      "typ": "party",
+      "text": "+2 citations!",
+      "zeit": "2026-12-17T19:47:21Z",
+      "bis": "2026-12-19T19:47:21Z",
+      "key": "z2026-12-17T19:47:21Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-17T13:25:30Z",
+  "letzter_erfolg": "2026-12-17T19:47:21Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -561,29 +584,42 @@
     "0lqC2iIAAAAJ:NMxIlDl6LWMC": "2026-07-11",
     "0lqC2iIAAAAJ:blknAaTinKkC": "2026-05-21",
     "0lqC2iIAAAAJ:JV2RwH3_ST0C": "2026-05-21",
-    "0lqC2iIAAAAJ:M3NEmzRMIkIC": "2026-05-21"
+    "0lqC2iIAAAAJ:M3NEmzRMIkIC": "2026-05-21",
+    "0lqC2iIAAAAJ:maZDTaKrznsC": "2026-05-21",
+    "0lqC2iIAAAAJ:isC4tDSrTZIC": "2026-05-20",
+    "0lqC2iIAAAAJ:TFP_iSt0sucC": "2026-05-14"
   },
   "scholar_citing_seen": [
+    "-cCHPOjGZFQJ",
+    "-g0Q7BVdK6IJ",
+    "01oxbUy6u04J",
     "0Yb6nBvGaRQJ",
+    "222g55oPzOsJ",
     "3tsFlVbQ8isJ",
     "4UT0QhHq6SwJ",
+    "6j8spOYtjJMJ",
     "8_X8dYJ-3NYJ",
     "92oWyULoZQwJ",
+    "AwMj4EBujbkJ",
     "BZE_DLqulPsJ",
     "BjRIc5imUvUJ",
     "BqkABDWjxYkJ",
     "D15oaDAzEmsJ",
     "E4MKXAn6vsoJ",
     "Ek_wefl7fOgJ",
+    "Ie7XMvRMIW8J",
     "J5h3vvtYMdgJ",
+    "JSD9GISN-C4J",
     "K2WnuhR9HxkJ",
     "K2b3WMShiisJ",
     "KchHbVilEHwJ",
     "KyCzwBW8UE4J",
     "N1FtYUxr9UgJ",
     "NKnB16B_x8AJ",
+    "Nf_-MUdle1gJ",
     "R80QuSj0qsgJ",
     "S4616tnem8YJ",
+    "VSTD3Rj6HU8J",
     "Xqs-0Tcg81cJ",
     "ZaJEwX3okAwJ",
     "a-OpWv2-tR8J",
@@ -596,9 +632,13 @@
     "dCAmrhS_GgwJ",
     "hJnew5RlU_cJ",
     "rGG0nrldThEJ",
+    "rvCPtuGQxwgJ",
     "s7ve8OLuhxcJ",
     "utZAFgYqe6gJ",
     "v-ztx2hUILoJ",
+    "vMZrXXc_ktUJ",
+    "vyjEI_9HvakJ",
+    "wNlVa_6KTH4J",
     "wRnhglBWSjgJ",
     "waLJokls8hQJ",
     "x_oKYZ8O_IUJ",
