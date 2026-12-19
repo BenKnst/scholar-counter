@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-18T23:44:59Z",
+  "aktualisiert": "2026-12-19T12:29:12Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 911,
-    "zitationen_5j": 904,
+    "zitationen": 912,
+    "zitationen_5j": 905,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -12,8 +12,8 @@
       "2022": 36,
       "2023": 68,
       "2024": 165,
-      "2025": 243,
-      "2026": 371
+      "2025": 242,
+      "2026": 373
     }
   },
   "h_countdown": {
@@ -25,14 +25,14 @@
       "id": "0lqC2iIAAAAJ:Se3iqnhoufwC",
       "titel": "Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",
       "jahr": "2022",
-      "zitationen": 104,
+      "zitationen": 105,
       "cites_id": "3007199696929868891,16820191009613830880"
     },
     {
       "id": "0lqC2iIAAAAJ:W7OEmFMy1HYC",
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
       "jahr": "2021",
-      "zitationen": 71,
+      "zitationen": 70,
       "cites_id": "5642935341936067340,7371601046133265178"
     },
     {
@@ -113,18 +113,18 @@
       "cites_id": "2358699300508183563"
     },
     {
+      "id": "0lqC2iIAAAAJ:4TOpqqG69KYC",
+      "titel": "Benchmarking usability of patient portals in Estonia, Finland, Norway, and Sweden",
+      "jahr": "2024",
+      "zitationen": 23,
+      "cites_id": "4548434825670834955"
+    },
+    {
       "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
       "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
       "jahr": "2025",
       "zitationen": 22,
       "cites_id": "12234286455605191323"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:4TOpqqG69KYC",
-      "titel": "Benchmarking usability of patient portals in Estonia, Finland, Norway, and Sweden",
-      "jahr": "2024",
-      "zitationen": 22,
-      "cites_id": "4548434825670834955"
     },
     {
       "id": "0lqC2iIAAAAJ:LkGwnXOMwfcC",
@@ -458,6 +458,25 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Ashby 2026: \"Preparing Future Physicians for Artificial Intelligence: Medical Students' Perceptions, Experiences, and Educational Needs\" -> \"Machine learning in medical education: a survey...\"",
+      "zeit": "2026-12-19T12:29:12Z",
+      "bis": "2026-12-21T12:29:12Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Alanen et al. 2026: \"Young people with chronic health conditions: longitudinal study of psychosocial assessment and digital health service use across transfer of care\" -> \"Benchmarking usability of patient portals in Es...\"",
+      "zeit": "2026-12-19T12:29:12Z",
+      "bis": "2026-12-21T12:29:12Z"
+    },
+    {
+      "typ": "party",
+      "text": "+1 citation!",
+      "zeit": "2026-12-19T12:29:12Z",
+      "bis": "2026-12-21T12:29:12Z",
+      "key": "z2026-12-19T12:29:12Z"
+    },
     {
       "typ": "zitiert_in",
       "text": "Cited by Gunasekera et al. 2026: \"From principles to measurement: a risk-proportionate, evidence-weighted framework for assessing bias and explainability readiness of healthcare AI in the United ...\" -> \"General practitioners' opinions of generative a...\"",

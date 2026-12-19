@@ -3,12 +3,12 @@
   "pubs": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": {
       "titel": "Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",
-      "zitationen": 104,
+      "zitationen": 105,
       "jahr": "2022"
     },
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": {
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
-      "zitationen": 71,
+      "zitationen": 70,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
@@ -68,7 +68,7 @@
     },
     "0lqC2iIAAAAJ:4TOpqqG69KYC": {
       "titel": "Benchmarking usability of patient portals in Estonia, Finland, Norway, and Sweden",
-      "zitationen": 22,
+      "zitationen": 23,
       "jahr": "2024"
     },
     "0lqC2iIAAAAJ:LkGwnXOMwfcC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 911,
+  "zitationen": 912,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -328,7 +328,8 @@
     "2026-12-15": 905,
     "2026-12-16": 909,
     "2026-12-17": 911,
-    "2026-12-18": 911
+    "2026-12-18": 911,
+    "2026-12-19": 912
   },
   "verlauf": [
     [
@@ -382,6 +383,10 @@
     [
       "2026-12-18T23:44:59Z",
       911
+    ],
+    [
+      "2026-12-19T12:29:12Z",
+      912
     ]
   ],
   "events": [
@@ -559,10 +564,29 @@
       "zeit": "2026-12-17T19:47:21Z",
       "bis": "2026-12-19T19:47:21Z",
       "key": "z2026-12-17T19:47:21Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Ashby 2026: \"Preparing Future Physicians for Artificial Intelligence: Medical Students' Perceptions, Experiences, and Educational Needs\" -> \"Machine learning in medical education: a survey...\"",
+      "zeit": "2026-12-19T12:29:12Z",
+      "bis": "2026-12-21T12:29:12Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Alanen et al. 2026: \"Young people with chronic health conditions: longitudinal study of psychosocial assessment and digital health service use across transfer of care\" -> \"Benchmarking usability of patient portals in Es...\"",
+      "zeit": "2026-12-19T12:29:12Z",
+      "bis": "2026-12-21T12:29:12Z"
+    },
+    {
+      "typ": "party",
+      "text": "+1 citation!",
+      "zeit": "2026-12-19T12:29:12Z",
+      "bis": "2026-12-21T12:29:12Z",
+      "key": "z2026-12-19T12:29:12Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-18T23:44:59Z",
+  "letzter_erfolg": "2026-12-19T12:29:12Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -602,11 +626,15 @@
     "-cCHPOjGZFQJ",
     "-g0Q7BVdK6IJ",
     "01oxbUy6u04J",
+    "0SBaSwQRq6wJ",
     "0Yb6nBvGaRQJ",
+    "0uirAF3r3d0J",
     "222g55oPzOsJ",
+    "2gkC9KLsV_oJ",
     "3tsFlVbQ8isJ",
     "4UT0QhHq6SwJ",
     "6j8spOYtjJMJ",
+    "7a8LgL2FDN0J",
     "8_X8dYJ-3NYJ",
     "92oWyULoZQwJ",
     "AwMj4EBujbkJ",
@@ -623,11 +651,16 @@
     "K2b3WMShiisJ",
     "KchHbVilEHwJ",
     "KyCzwBW8UE4J",
+    "Li7PVLwR6QMJ",
     "N1FtYUxr9UgJ",
     "NKnB16B_x8AJ",
+    "NQM2sF8WcQAJ",
     "Nf_-MUdle1gJ",
     "R80QuSj0qsgJ",
+    "RJ4Nl5Xw1SoJ",
+    "RS6qj4RlO4YJ",
     "S4616tnem8YJ",
+    "TcIZ4pGNMocJ",
     "VSTD3Rj6HU8J",
     "Xqs-0Tcg81cJ",
     "ZaJEwX3okAwJ",
@@ -636,21 +669,30 @@
     "aLnd0o_JHR0J",
     "aTdXRnAbfccJ",
     "bO_9xh--3skJ",
+    "bQc6fqYlWEUJ",
     "c7uDKrmu1MUJ",
     "chBl2EYV2poJ",
     "dCAmrhS_GgwJ",
+    "db0HMLfTZv8J",
+    "evHYUHYr-EYJ",
     "hJnew5RlU_cJ",
+    "jE3uq9wNZIEJ",
+    "o_at1IrhOAgJ",
+    "qigzVtWiX3gJ",
     "rGG0nrldThEJ",
     "rvCPtuGQxwgJ",
     "s7ve8OLuhxcJ",
     "utZAFgYqe6gJ",
     "v-ztx2hUILoJ",
+    "vAuu57bomdcJ",
     "vMZrXXc_ktUJ",
     "vyjEI_9HvakJ",
     "wNlVa_6KTH4J",
     "wRnhglBWSjgJ",
     "waLJokls8hQJ",
+    "wxEGVe738i4J",
     "x_oKYZ8O_IUJ",
+    "y3UQMMnm4-IJ",
     "yJDBxVAaXuIJ",
     "yixPAuPXyY8J",
     "zUWuxQS8ED8J",
