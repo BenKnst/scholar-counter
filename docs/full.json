@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-20T12:35:19Z",
+  "aktualisiert": "2026-12-20T19:23:51Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 912,
-    "zitationen_5j": 905,
+    "zitationen": 919,
+    "zitationen_5j": 912,
     "h_index": 18,
     "i10_index": 26,
     "pro_jahr": {
@@ -13,7 +13,7 @@
       "2023": 68,
       "2024": 165,
       "2025": 242,
-      "2026": 373
+      "2026": 381
     }
   },
   "h_countdown": {
@@ -39,14 +39,14 @@
       "id": "0lqC2iIAAAAJ:kNdYIx-mwKoC",
       "titel": "Patients’ Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
       "jahr": "2023",
-      "zitationen": 65,
+      "zitationen": 68,
       "cites_id": "12043543055323467659"
     },
     {
       "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
       "jahr": "2025",
-      "zitationen": 50,
+      "zitationen": 51,
       "cites_id": "14200263494548522599"
     },
     {
@@ -57,18 +57,18 @@
       "cites_id": "4529283311851755459"
     },
     {
+      "id": "0lqC2iIAAAAJ:mVmsd5A6BfQC",
+      "titel": "A Nordic Perspective on Patient Online Record Access and the European Health Data Space",
+      "jahr": "2024",
+      "zitationen": 37,
+      "cites_id": "7392961711613052760"
+    },
+    {
       "id": "0lqC2iIAAAAJ:0EnyYjriUFMC",
       "titel": "Patient Online Record Access in English Primary Care: Qualitative Survey Study of General Practitioners’ Views",
       "jahr": "2023",
       "zitationen": 37,
       "cites_id": "9212189990119317451"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:mVmsd5A6BfQC",
-      "titel": "A Nordic Perspective on Patient Online Record Access and the European Health Data Space",
-      "jahr": "2024",
-      "zitationen": 35,
-      "cites_id": "7392961711613052760"
     },
     {
       "id": "0lqC2iIAAAAJ:WF5omc3nYNoC",
@@ -127,18 +127,18 @@
       "cites_id": "12234286455605191323"
     },
     {
+      "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
+      "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
+      "jahr": "2025",
+      "zitationen": 22,
+      "cites_id": "11115562960752526684"
+    },
+    {
       "id": "0lqC2iIAAAAJ:LkGwnXOMwfcC",
       "titel": "Not really nice: a commentary on the recent version of NICE guidelines [NG193: chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management …",
       "jahr": "2021",
       "zitationen": 22,
       "cites_id": "8794984168369011554"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
-      "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
-      "jahr": "2025",
-      "zitationen": 21,
-      "cites_id": "11115562960752526684"
     },
     {
       "id": "0lqC2iIAAAAJ:M3ejUd6NZC8C",
@@ -211,13 +211,6 @@
       "cites_id": "7953052742669945755"
     },
     {
-      "id": "0lqC2iIAAAAJ:R3hNpaxXUhUC",
-      "titel": "Health Care Professionals’ Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Scoping Review",
-      "jahr": "2025",
-      "zitationen": 8,
-      "cites_id": "3523094258301616241"
-    },
-    {
       "id": "0lqC2iIAAAAJ:4DMP91E08xMC",
       "titel": "Mapping Patients’ Online Record Access Worldwide: Preliminary Results from an International Survey of Healthcare Experts",
       "jahr": "2024",
@@ -260,11 +253,25 @@
       "cites_id": "3712019465029273180"
     },
     {
+      "id": "0lqC2iIAAAAJ:R3hNpaxXUhUC",
+      "titel": "Health Care Professionals’ Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Scoping Review",
+      "jahr": "2025",
+      "zitationen": 6,
+      "cites_id": "3523094258301616241"
+    },
+    {
       "id": "0lqC2iIAAAAJ:k_IJM867U9cC",
       "titel": "Mapping Existing Evidence on Physicians' and Patients' Experiences with GenAI in Clinical Communication and Documentation: A Rapid Review",
       "jahr": "2026",
       "zitationen": 5,
       "cites_id": "14108004957289682989"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:dhFuZR0502QC",
+      "titel": "Impact of healthcare education on preferences for electronic health records: Results from national survey of patient users in Sweden",
+      "jahr": "2024",
+      "zitationen": 5,
+      "cites_id": "4001622996692941442"
     },
     {
       "id": "0lqC2iIAAAAJ:BqipwSGYUEgC",
@@ -321,13 +328,6 @@
       "jahr": "2025",
       "zitationen": 3,
       "cites_id": "9238843522144848645"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:dhFuZR0502QC",
-      "titel": "Impact of healthcare education on preferences for electronic health records: Results from national survey of patient users in Sweden",
-      "jahr": "2024",
-      "zitationen": 3,
-      "cites_id": "4001622996692941442"
     },
     {
       "id": "0lqC2iIAAAAJ:iH-uZ7U-co4C",
@@ -458,6 +458,43 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Jacobsen 2026: \"Når pasienten søker informasjon\" -> \"Patients' Experiences of a National Patient Por...\" (+2 more)",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Xu et al. 2026: \"Patient-safe radiological language: Reducing nocebo harm in orthopedic imaging reports\" -> \"A Nordic Perspective on Patient Online Record A...\" (+1 more)",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Impact of Patient Online Record Access on Documentation: Scoping Review",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Impact of healthcare education on preferences for electronic health records: Results from national survey of patient users in Sweden",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "party",
+      "text": "+7 citations!",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z",
+      "key": "z2026-12-20T19:23:51Z"
+    },
     {
       "typ": "zitiert_in",
       "text": "Cited by Ashby 2026: \"Preparing Future Physicians for Artificial Intelligence: Medical Students' Perceptions, Experiences, and Educational Needs\" -> \"Machine learning in medical education: a survey...\"",

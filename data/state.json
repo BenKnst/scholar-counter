@@ -13,7 +13,7 @@
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
       "titel": "Patients’ Experiences of a National Patient Portal and Its Usability: Cross-Sectional Survey Study",
-      "zitationen": 65,
+      "zitationen": 68,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:_kc_bZDykSQC": {
@@ -23,7 +23,7 @@
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 50,
+      "zitationen": 51,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -33,7 +33,7 @@
     },
     "0lqC2iIAAAAJ:mVmsd5A6BfQC": {
       "titel": "A Nordic Perspective on Patient Online Record Access and the European Health Data Space",
-      "zitationen": 35,
+      "zitationen": 37,
       "jahr": "2024"
     },
     "0lqC2iIAAAAJ:WF5omc3nYNoC": {
@@ -83,7 +83,7 @@
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
       "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
-      "zitationen": 21,
+      "zitationen": 22,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:M3ejUd6NZC8C": {
@@ -153,7 +153,7 @@
     },
     "0lqC2iIAAAAJ:R3hNpaxXUhUC": {
       "titel": "Health Care Professionals’ Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Scoping Review",
-      "zitationen": 8,
+      "zitationen": 6,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:mB3voiENLucC": {
@@ -213,7 +213,7 @@
     },
     "0lqC2iIAAAAJ:dhFuZR0502QC": {
       "titel": "Impact of healthcare education on preferences for electronic health records: Results from national survey of patient users in Sweden",
-      "zitationen": 3,
+      "zitationen": 5,
       "jahr": "2024"
     },
     "0lqC2iIAAAAJ:7PzlFSSx8tAC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 912,
+  "zitationen": 919,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -330,7 +330,7 @@
     "2026-12-17": 911,
     "2026-12-18": 911,
     "2026-12-19": 912,
-    "2026-12-20": 912
+    "2026-12-20": 919
   },
   "verlauf": [
     [
@@ -396,6 +396,10 @@
     [
       "2026-12-20T12:35:19Z",
       912
+    ],
+    [
+      "2026-12-20T19:23:51Z",
+      919
     ]
   ],
   "events": [
@@ -592,10 +596,47 @@
       "zeit": "2026-12-19T12:29:12Z",
       "bis": "2026-12-21T12:29:12Z",
       "key": "z2026-12-19T12:29:12Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Jacobsen 2026: \"Når pasienten søker informasjon\" -> \"Patients' Experiences of a National Patient Por...\" (+2 more)",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Xu et al. 2026: \"Patient-safe radiological language: Reducing nocebo harm in orthopedic imaging reports\" -> \"A Nordic Perspective on Patient Online Record A...\" (+1 more)",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Impact of Patient Online Record Access on Documentation: Scoping Review",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Impact of healthcare education on preferences for electronic health records: Results from national survey of patient users in Sweden",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z"
+    },
+    {
+      "typ": "party",
+      "text": "+7 citations!",
+      "zeit": "2026-12-20T19:23:51Z",
+      "bis": "2026-12-22T19:23:51Z",
+      "key": "z2026-12-20T19:23:51Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-20T12:35:19Z",
+  "letzter_erfolg": "2026-12-20T19:23:51Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -635,15 +676,19 @@
     "-cCHPOjGZFQJ",
     "-g0Q7BVdK6IJ",
     "01oxbUy6u04J",
+    "09FynF64Fz0J",
     "0SBaSwQRq6wJ",
     "0Yb6nBvGaRQJ",
+    "0p_hK7Jp0-cJ",
     "0uirAF3r3d0J",
     "222g55oPzOsJ",
     "2gkC9KLsV_oJ",
+    "3fbSeqZphvQJ",
     "3tsFlVbQ8isJ",
     "4UT0QhHq6SwJ",
     "6j8spOYtjJMJ",
     "7a8LgL2FDN0J",
+    "7dAy1-yre6oJ",
     "8_X8dYJ-3NYJ",
     "92oWyULoZQwJ",
     "AwMj4EBujbkJ",
@@ -651,7 +696,9 @@
     "BjRIc5imUvUJ",
     "BqkABDWjxYkJ",
     "D15oaDAzEmsJ",
+    "DeirRpbTUjcJ",
     "E4MKXAn6vsoJ",
+    "EIVPtBUCz-0J",
     "Ek_wefl7fOgJ",
     "Ie7XMvRMIW8J",
     "J5h3vvtYMdgJ",
@@ -660,15 +707,18 @@
     "K2b3WMShiisJ",
     "KchHbVilEHwJ",
     "KyCzwBW8UE4J",
+    "L98wUy9fVRYJ",
     "Li7PVLwR6QMJ",
     "N1FtYUxr9UgJ",
     "NKnB16B_x8AJ",
     "NQM2sF8WcQAJ",
     "Nf_-MUdle1gJ",
+    "P_rBGCC3pZ0J",
     "R80QuSj0qsgJ",
     "RJ4Nl5Xw1SoJ",
     "RS6qj4RlO4YJ",
     "S4616tnem8YJ",
+    "TMRGbni-OZ8J",
     "TcIZ4pGNMocJ",
     "VSTD3Rj6HU8J",
     "Xqs-0Tcg81cJ",
@@ -684,15 +734,22 @@
     "dCAmrhS_GgwJ",
     "db0HMLfTZv8J",
     "evHYUHYr-EYJ",
+    "f8x4biF7ekAJ",
+    "hGRrla1xm7AJ",
     "hJnew5RlU_cJ",
+    "hgkPd8r_jdUJ",
     "jE3uq9wNZIEJ",
+    "jhiVzDtcpuEJ",
+    "lmUE2i4LFpwJ",
     "o_at1IrhOAgJ",
     "qigzVtWiX3gJ",
     "rGG0nrldThEJ",
+    "rJ434IPlM-YJ",
     "rvCPtuGQxwgJ",
     "s7ve8OLuhxcJ",
     "utZAFgYqe6gJ",
     "v-ztx2hUILoJ",
+    "v8VlnwO4G0cJ",
     "vAuu57bomdcJ",
     "vMZrXXc_ktUJ",
     "vyjEI_9HvakJ",
@@ -701,6 +758,7 @@
     "waLJokls8hQJ",
     "wxEGVe738i4J",
     "x_oKYZ8O_IUJ",
+    "xy5Vq79Cz10J",
     "y3UQMMnm4-IJ",
     "yJDBxVAaXuIJ",
     "yixPAuPXyY8J",
