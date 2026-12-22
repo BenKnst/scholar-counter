@@ -23,7 +23,7 @@
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 51,
+      "zitationen": 52,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -98,7 +98,7 @@
     },
     "0lqC2iIAAAAJ:TQgYirikUcIC": {
       "titel": "Generative artificial intelligence in medicine: a mixed-methods survey of UK general practitioners",
-      "zitationen": 16,
+      "zitationen": 17,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:ULOm3_A8WrAC": {
@@ -153,7 +153,7 @@
     },
     "0lqC2iIAAAAJ:R3hNpaxXUhUC": {
       "titel": "Health Care Professionals’ Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Scoping Review",
-      "zitationen": 6,
+      "zitationen": 8,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:mB3voiENLucC": {
@@ -163,7 +163,7 @@
     },
     "0lqC2iIAAAAJ:YFjsv_pBGBYC": {
       "titel": "Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
-      "zitationen": 6,
+      "zitationen": 7,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:k_IJM867U9cC": {
@@ -173,7 +173,7 @@
     },
     "0lqC2iIAAAAJ:bEWYMUwI8FkC": {
       "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
-      "zitationen": 7,
+      "zitationen": 8,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:QIV2ME_5wuYC": {
@@ -193,7 +193,7 @@
     },
     "0lqC2iIAAAAJ:j3f4tGmQtD8C": {
       "titel": "Use of ambient AI scribe in physicians’ clinical documentation: a protocol for a systematic review on effectiveness, efficiency, and satisfaction",
-      "zitationen": 4,
+      "zitationen": 5,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:4JMBOYKVnBMC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 919,
+  "zitationen": 926,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -332,7 +332,7 @@
     "2026-12-19": 912,
     "2026-12-20": 919,
     "2026-12-21": 919,
-    "2026-12-22": 919
+    "2026-12-22": 926
   },
   "verlauf": [
     [
@@ -406,6 +406,10 @@
     [
       "2026-12-22T00:47:04Z",
       919
+    ],
+    [
+      "2026-12-22T14:19:54Z",
+      926
     ]
   ],
   "events": [
@@ -639,10 +643,53 @@
       "zeit": "2026-12-20T19:23:51Z",
       "bis": "2026-12-22T19:23:51Z",
       "key": "z2026-12-20T19:23:51Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Thio et al. 2026: \"Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study\" -> \"General practitioners' adoption of generative a...\"",
+      "zeit": "2026-12-22T14:19:54Z",
+      "bis": "2026-12-24T14:19:54Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Veronica 2026: \"Patient-Centred Primary Care in England: Implementation, Risks, Regulation and Potential of Digital Innovation\" -> \"Generative artificial intelligence in medicine:...\"",
+      "zeit": "2026-12-22T14:19:54Z",
+      "bis": "2026-12-24T14:19:54Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "zeit": "2026-12-22T14:19:54Z",
+      "bis": "2026-12-24T14:19:54Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+2 citations: Health Care Professionals' Experiences and Opinions About Generative AI and Ambient Scribes in Clinical Documentation: Protocol for a Sco...",
+      "zeit": "2026-12-22T14:19:54Z",
+      "bis": "2026-12-24T14:19:54Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Ambient AI in primary care: an exploratory mixed methods survey of UK general practitioners",
+      "zeit": "2026-12-22T14:19:54Z",
+      "bis": "2026-12-24T14:19:54Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Use of ambient AI scribe in physicians' clinical documentation: a protocol for a systematic review on effectiveness, efficiency, and sati...",
+      "zeit": "2026-12-22T14:19:54Z",
+      "bis": "2026-12-24T14:19:54Z"
+    },
+    {
+      "typ": "party",
+      "text": "+7 citations!",
+      "zeit": "2026-12-22T14:19:54Z",
+      "bis": "2026-12-24T14:19:54Z",
+      "key": "z2026-12-22T14:19:54Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-22T00:47:04Z",
+  "letzter_erfolg": "2026-12-22T14:19:54Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -683,6 +730,7 @@
     "-g0Q7BVdK6IJ",
     "01oxbUy6u04J",
     "09FynF64Fz0J",
+    "0JN878-e79UJ",
     "0SBaSwQRq6wJ",
     "0Yb6nBvGaRQJ",
     "0p_hK7Jp0-cJ",
@@ -691,10 +739,14 @@
     "2gkC9KLsV_oJ",
     "3fbSeqZphvQJ",
     "3tsFlVbQ8isJ",
+    "46Ih6vPU2CQJ",
     "4UT0QhHq6SwJ",
+    "4y3ajbKtrMQJ",
     "6j8spOYtjJMJ",
     "7a8LgL2FDN0J",
     "7dAy1-yre6oJ",
+    "8GlhzfWghu4J",
+    "8ISHhVL8yEwJ",
     "8_X8dYJ-3NYJ",
     "92oWyULoZQwJ",
     "AwMj4EBujbkJ",
@@ -715,6 +767,8 @@
     "KyCzwBW8UE4J",
     "L98wUy9fVRYJ",
     "Li7PVLwR6QMJ",
+    "MRVBvYjSu_EJ",
+    "MSuL-wQG1pgJ",
     "N1FtYUxr9UgJ",
     "NKnB16B_x8AJ",
     "NQM2sF8WcQAJ",
@@ -724,10 +778,12 @@
     "RJ4Nl5Xw1SoJ",
     "RS6qj4RlO4YJ",
     "S4616tnem8YJ",
+    "Sb9BuzaznhsJ",
     "TMRGbni-OZ8J",
     "TcIZ4pGNMocJ",
     "VSTD3Rj6HU8J",
     "Xqs-0Tcg81cJ",
+    "Y8F4vm2HfgsJ",
     "ZaJEwX3okAwJ",
     "a-OpWv2-tR8J",
     "a0KGHF4GQ4IJ",
@@ -739,6 +795,7 @@
     "chBl2EYV2poJ",
     "dCAmrhS_GgwJ",
     "db0HMLfTZv8J",
+    "eJcP-EsyhAQJ",
     "evHYUHYr-EYJ",
     "f8x4biF7ekAJ",
     "hGRrla1xm7AJ",
