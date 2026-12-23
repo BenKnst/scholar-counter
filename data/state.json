@@ -415,6 +415,10 @@
     [
       "2026-12-23T13:59:49Z",
       925
+    ],
+    [
+      "2026-12-23T20:45:38Z",
+      925
     ]
   ],
   "events": [
@@ -694,7 +698,7 @@
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-23T13:59:49Z",
+  "letzter_erfolg": "2026-12-23T20:45:38Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
