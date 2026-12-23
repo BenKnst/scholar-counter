@@ -1,9 +1,9 @@
 {
-  "aktualisiert": "2026-12-22T20:53:44Z",
+  "aktualisiert": "2026-12-23T13:59:49Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 926,
+    "zitationen": 925,
     "zitationen_5j": 919,
     "h_index": 18,
     "i10_index": 26,
@@ -120,13 +120,6 @@
       "cites_id": "4548434825670834955"
     },
     {
-      "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
-      "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "jahr": "2025",
-      "zitationen": 22,
-      "cites_id": "12234286455605191323"
-    },
-    {
       "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
       "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
       "jahr": "2025",
@@ -139,6 +132,13 @@
       "jahr": "2021",
       "zitationen": 22,
       "cites_id": "8794984168369011554"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
+      "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
+      "jahr": "2025",
+      "zitationen": 21,
+      "cites_id": "12234286455605191323"
     },
     {
       "id": "0lqC2iIAAAAJ:M3ejUd6NZC8C",

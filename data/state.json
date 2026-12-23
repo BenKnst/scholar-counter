@@ -78,7 +78,7 @@
     },
     "0lqC2iIAAAAJ:HDshCWvjkbEC": {
       "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "zitationen": 22,
+      "zitationen": 21,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 926,
+  "zitationen": 925,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -332,13 +332,10 @@
     "2026-12-19": 912,
     "2026-12-20": 919,
     "2026-12-21": 919,
-    "2026-12-22": 926
+    "2026-12-22": 926,
+    "2026-12-23": 925
   },
   "verlauf": [
-    [
-      "2026-12-15T02:07:18Z",
-      905
-    ],
     [
       "2026-12-16T02:28:19Z",
       909
@@ -414,6 +411,10 @@
     [
       "2026-12-22T20:53:44Z",
       926
+    ],
+    [
+      "2026-12-23T13:59:49Z",
+      925
     ]
   ],
   "events": [
@@ -693,7 +694,7 @@
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-22T20:53:44Z",
+  "letzter_erfolg": "2026-12-23T13:59:49Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
