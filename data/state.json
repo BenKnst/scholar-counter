@@ -78,7 +78,7 @@
     },
     "0lqC2iIAAAAJ:HDshCWvjkbEC": {
       "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "zitationen": 21,
+      "zitationen": 22,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
@@ -93,7 +93,7 @@
     },
     "0lqC2iIAAAAJ:YOwf2qJgpHMC": {
       "titel": "Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
-      "zitationen": 17,
+      "zitationen": 18,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:TQgYirikUcIC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 925,
+  "zitationen": 927,
   "h_index": 18,
   "taeglich": {
     "2026-12-02": 887,
@@ -334,13 +334,9 @@
     "2026-12-21": 919,
     "2026-12-22": 926,
     "2026-12-23": 925,
-    "2026-12-24": 925
+    "2026-12-24": 927
   },
   "verlauf": [
-    [
-      "2026-12-16T17:23:44Z",
-      909
-    ],
     [
       "2026-12-17T00:18:33Z",
       909
@@ -420,6 +416,10 @@
     [
       "2026-12-24T14:03:30Z",
       925
+    ],
+    [
+      "2026-12-24T20:42:46Z",
+      927
     ]
   ],
   "events": [
@@ -696,10 +696,29 @@
       "zeit": "2026-12-22T14:19:54Z",
       "bis": "2026-12-24T14:19:54Z",
       "key": "z2026-12-22T14:19:54Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' opinions of generative artificial intelligence in the UK: An online survey",
+      "zeit": "2026-12-24T20:42:46Z",
+      "bis": "2026-12-26T20:42:46Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Feng et al. 2026: \"Governing Information Boundaries in Depression Care: A Rapid Scoping Synthesis of Consent, Confidentiality, and Cross-Sector Coordination\" -> \"Errors, Omissions, and Offenses in the Health R...\"",
+      "zeit": "2026-12-24T20:42:46Z",
+      "bis": "2026-12-26T20:42:46Z"
+    },
+    {
+      "typ": "party",
+      "text": "+2 citations!",
+      "zeit": "2026-12-24T20:42:46Z",
+      "bis": "2026-12-26T20:42:46Z",
+      "key": "z2026-12-24T20:42:46Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-24T14:03:30Z",
+  "letzter_erfolg": "2026-12-24T20:42:46Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -758,6 +777,7 @@
     "8GlhzfWghu4J",
     "8ISHhVL8yEwJ",
     "8_X8dYJ-3NYJ",
+    "8v_xwijRquwJ",
     "92oWyULoZQwJ",
     "AwMj4EBujbkJ",
     "BZE_DLqulPsJ",
@@ -792,6 +812,7 @@
     "TMRGbni-OZ8J",
     "TcIZ4pGNMocJ",
     "VSTD3Rj6HU8J",
+    "WFbbh71CvxgJ",
     "Xqs-0Tcg81cJ",
     "Y8F4vm2HfgsJ",
     "ZaJEwX3okAwJ",
@@ -806,6 +827,7 @@
     "dCAmrhS_GgwJ",
     "db0HMLfTZv8J",
     "eJcP-EsyhAQJ",
+    "eYNFzjQyrIAJ",
     "evHYUHYr-EYJ",
     "f8x4biF7ekAJ",
     "hGRrla1xm7AJ",
@@ -813,6 +835,7 @@
     "hgkPd8r_jdUJ",
     "jE3uq9wNZIEJ",
     "jhiVzDtcpuEJ",
+    "lWBpTjxJNLIJ",
     "lmUE2i4LFpwJ",
     "o_at1IrhOAgJ",
     "qigzVtWiX3gJ",
@@ -835,6 +858,7 @@
     "y3UQMMnm4-IJ",
     "yJDBxVAaXuIJ",
     "yixPAuPXyY8J",
+    "yp94WHu-azMJ",
     "zUWuxQS8ED8J",
     "zZKeaJRv9TUJ"
   ],
