@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-25T20:38:05Z",
+  "aktualisiert": "2026-12-26T13:25:15Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 927,
-    "zitationen_5j": 920,
-    "h_index": 18,
+    "zitationen": 929,
+    "zitationen_5j": 923,
+    "h_index": 19,
     "i10_index": 26,
     "pro_jahr": {
       "2021": 12,
       "2022": 36,
       "2023": 68,
       "2024": 166,
-      "2025": 242,
-      "2026": 387
+      "2025": 244,
+      "2026": 388
     }
   },
   "h_countdown": {
-    "naechster": 19,
-    "fehlend": 1
+    "naechster": 20,
+    "fehlend": 5
   },
   "publikationen": [
     {
@@ -46,14 +46,14 @@
       "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
       "jahr": "2025",
-      "zitationen": 52,
+      "zitationen": 53,
       "cites_id": "14200263494548522599"
     },
     {
       "id": "0lqC2iIAAAAJ:_kc_bZDykSQC",
       "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
       "jahr": "2023",
-      "zitationen": 46,
+      "zitationen": 47,
       "cites_id": "4529283311851755459"
     },
     {
@@ -120,13 +120,6 @@
       "cites_id": "4548434825670834955"
     },
     {
-      "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
-      "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "jahr": "2025",
-      "zitationen": 22,
-      "cites_id": "12234286455605191323"
-    },
-    {
       "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
       "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
       "jahr": "2025",
@@ -141,6 +134,13 @@
       "cites_id": "8794984168369011554"
     },
     {
+      "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
+      "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
+      "jahr": "2025",
+      "zitationen": 21,
+      "cites_id": "12234286455605191323"
+    },
+    {
       "id": "0lqC2iIAAAAJ:M3ejUd6NZC8C",
       "titel": "Users’ Experiences With Online Access to Electronic Health Records in Mental and Somatic Health Care: Cross-Sectional Study",
       "jahr": "2023",
@@ -151,7 +151,7 @@
       "id": "0lqC2iIAAAAJ:YOwf2qJgpHMC",
       "titel": "Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
       "jahr": "2023",
-      "zitationen": 18,
+      "zitationen": 19,
       "cites_id": "1286322144384032535"
     },
     {
@@ -458,6 +458,38 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Huvila et al. 2026: \"Age-Related Differences in the Reasons for Reading Patient-Accessible Electronic Health Records: Cross-Sectional Analysis of a National Survey of Swedish ...\" -> \"The NORDeHEALTH 2022 patient survey: cross-sect...\"",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z"
+    },
+    {
+      "typ": "party",
+      "text": "+2 citations!",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z",
+      "key": "z2026-12-26T13:25:15Z"
+    },
+    {
+      "typ": "feier",
+      "text": "h-index 19!",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z",
+      "key": "h19"
+    },
     {
       "typ": "zitiert",
       "text": "+1 citation: General practitioners' opinions of generative artificial intelligence in the UK: An online survey",

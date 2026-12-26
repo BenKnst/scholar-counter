@@ -18,12 +18,12 @@
     },
     "0lqC2iIAAAAJ:_kc_bZDykSQC": {
       "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
-      "zitationen": 46,
+      "zitationen": 47,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 52,
+      "zitationen": 53,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -78,7 +78,7 @@
     },
     "0lqC2iIAAAAJ:HDshCWvjkbEC": {
       "titel": "General practitioners’ opinions of generative artificial intelligence in the UK: An online survey",
-      "zitationen": 22,
+      "zitationen": 21,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
@@ -93,7 +93,7 @@
     },
     "0lqC2iIAAAAJ:YOwf2qJgpHMC": {
       "titel": "Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
-      "zitationen": 18,
+      "zitationen": 19,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:TQgYirikUcIC": {
@@ -312,8 +312,8 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 927,
-  "h_index": 18,
+  "zitationen": 929,
+  "h_index": 19,
   "taeglich": {
     "2026-12-02": 887,
     "2026-12-03": 887,
@@ -335,17 +335,10 @@
     "2026-12-22": 926,
     "2026-12-23": 925,
     "2026-12-24": 927,
-    "2026-12-25": 927
+    "2026-12-25": 927,
+    "2026-12-26": 929
   },
   "verlauf": [
-    [
-      "2026-12-17T23:41:06Z",
-      911
-    ],
-    [
-      "2026-12-18T12:58:52Z",
-      911
-    ],
     [
       "2026-12-18T19:49:45Z",
       911
@@ -417,6 +410,10 @@
     [
       "2026-12-25T20:38:05Z",
       927
+    ],
+    [
+      "2026-12-26T13:25:15Z",
+      929
     ]
   ],
   "events": [
@@ -712,10 +709,42 @@
       "zeit": "2026-12-24T20:42:46Z",
       "bis": "2026-12-26T20:42:46Z",
       "key": "z2026-12-24T20:42:46Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Huvila et al. 2026: \"Age-Related Differences in the Reasons for Reading Patient-Accessible Electronic Health Records: Cross-Sectional Analysis of a National Survey of Swedish ...\" -> \"The NORDeHEALTH 2022 patient survey: cross-sect...\"",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z"
+    },
+    {
+      "typ": "party",
+      "text": "+2 citations!",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z",
+      "key": "z2026-12-26T13:25:15Z"
+    },
+    {
+      "typ": "feier",
+      "text": "h-index 19!",
+      "zeit": "2026-12-26T13:25:15Z",
+      "bis": "2026-12-28T13:25:15Z",
+      "key": "h19"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-25T20:38:05Z",
+  "letzter_erfolg": "2026-12-26T13:25:15Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -771,6 +800,7 @@
     "6j8spOYtjJMJ",
     "7a8LgL2FDN0J",
     "7dAy1-yre6oJ",
+    "87VqVIffszYJ",
     "8GlhzfWghu4J",
     "8ISHhVL8yEwJ",
     "8_X8dYJ-3NYJ",
@@ -785,6 +815,7 @@
     "E4MKXAn6vsoJ",
     "EIVPtBUCz-0J",
     "Ek_wefl7fOgJ",
+    "HaJ9EwkBay4J",
     "Ie7XMvRMIW8J",
     "J5h3vvtYMdgJ",
     "JSD9GISN-C4J",
@@ -801,6 +832,8 @@
     "NQM2sF8WcQAJ",
     "Nf_-MUdle1gJ",
     "P_rBGCC3pZ0J",
+    "Pwfvn3FiKYAJ",
+    "Qs8WQaCfqCkJ",
     "R80QuSj0qsgJ",
     "RJ4Nl5Xw1SoJ",
     "RS6qj4RlO4YJ",
@@ -808,6 +841,7 @@
     "Sb9BuzaznhsJ",
     "TMRGbni-OZ8J",
     "TcIZ4pGNMocJ",
+    "Upf-sRNjLnwJ",
     "VSTD3Rj6HU8J",
     "WFbbh71CvxgJ",
     "Xqs-0Tcg81cJ",
@@ -840,6 +874,7 @@
     "rJ434IPlM-YJ",
     "rvCPtuGQxwgJ",
     "s7ve8OLuhxcJ",
+    "tmUCKb6OpD8J",
     "utZAFgYqe6gJ",
     "v-ztx2hUILoJ",
     "v8VlnwO4G0cJ",
