@@ -98,7 +98,7 @@
     },
     "0lqC2iIAAAAJ:TQgYirikUcIC": {
       "titel": "Generative artificial intelligence in medicine: a mixed-methods survey of UK general practitioners",
-      "zitationen": 17,
+      "zitationen": 16,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:ULOm3_A8WrAC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 929,
+  "zitationen": 928,
   "h_index": 19,
   "taeglich": {
     "2026-12-02": 887,
@@ -336,17 +336,10 @@
     "2026-12-23": 925,
     "2026-12-24": 927,
     "2026-12-25": 927,
-    "2026-12-26": 929
+    "2026-12-26": 929,
+    "2026-12-27": 928
   },
   "verlauf": [
-    [
-      "2026-12-18T23:44:59Z",
-      911
-    ],
-    [
-      "2026-12-19T12:29:12Z",
-      912
-    ],
     [
       "2026-12-19T19:09:25Z",
       912
@@ -418,6 +411,10 @@
     [
       "2026-12-26T23:44:59Z",
       929
+    ],
+    [
+      "2026-12-27T13:36:14Z",
+      928
     ]
   ],
   "events": [
@@ -748,7 +745,7 @@
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-26T23:44:59Z",
+  "letzter_erfolg": "2026-12-27T13:36:14Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",

@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-26T23:44:59Z",
+  "aktualisiert": "2026-12-27T13:36:14Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 929,
-    "zitationen_5j": 923,
+    "zitationen": 928,
+    "zitationen_5j": 922,
     "h_index": 19,
     "i10_index": 26,
     "pro_jahr": {
@@ -13,12 +13,12 @@
       "2023": 68,
       "2024": 166,
       "2025": 244,
-      "2026": 388
+      "2026": 387
     }
   },
   "h_countdown": {
     "naechster": 20,
-    "fehlend": 5
+    "fehlend": 6
   },
   "publikationen": [
     {
@@ -158,7 +158,7 @@
       "id": "0lqC2iIAAAAJ:TQgYirikUcIC",
       "titel": "Generative artificial intelligence in medicine: a mixed-methods survey of UK general practitioners",
       "jahr": "2025",
-      "zitationen": 17,
+      "zitationen": 16,
       "cites_id": "13711014095706638483"
     },
     {
