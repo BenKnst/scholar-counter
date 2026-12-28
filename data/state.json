@@ -3,12 +3,12 @@
   "pubs": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": {
       "titel": "Machine learning in medical education: a survey of the experiences and opinions of medical students in Ireland",
-      "zitationen": 105,
+      "zitationen": 106,
       "jahr": "2022"
     },
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": {
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
-      "zitationen": 70,
+      "zitationen": 71,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
@@ -23,7 +23,7 @@
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 53,
+      "zitationen": 54,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
@@ -63,7 +63,7 @@
     },
     "0lqC2iIAAAAJ:ufrVoPGSRksC": {
       "titel": "Predictive action perception from explicit intention information in autism",
-      "zitationen": 27,
+      "zitationen": 28,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:4TOpqqG69KYC": {
@@ -118,7 +118,7 @@
     },
     "0lqC2iIAAAAJ:roLk4NBRz8UC": {
       "titel": "Placebo responses and their clinical implications in Fibromyalgia: A Meta-Analysis using SSRI and SNRI trials",
-      "zitationen": 12,
+      "zitationen": 13,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:ZeXyd9-uunAC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 928,
+  "zitationen": 933,
   "h_index": 19,
   "taeglich": {
     "2026-12-02": 887,
@@ -338,13 +338,9 @@
     "2026-12-25": 927,
     "2026-12-26": 929,
     "2026-12-27": 928,
-    "2026-12-28": 928
+    "2026-12-28": 933
   },
   "verlauf": [
-    [
-      "2026-12-20T12:35:19Z",
-      912
-    ],
     [
       "2026-12-20T19:23:51Z",
       919
@@ -416,6 +412,10 @@
     [
       "2026-12-28T00:00:02Z",
       928
+    ],
+    [
+      "2026-12-28T16:55:34Z",
+      933
     ]
   ],
   "events": [
@@ -743,10 +743,47 @@
       "zeit": "2026-12-26T13:25:15Z",
       "bis": "2026-12-28T13:25:15Z",
       "key": "h19"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Lukek et al. 2026: \"Artificial Intelligence and Professional Readiness in Health Professions Education: A Scoping Review\" -> \"Machine learning in medical education: a survey...\"",
+      "zeit": "2026-12-28T16:55:34Z",
+      "bis": "2026-12-30T16:55:34Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by ANIK 2026: \"EĞİTİMDE YAPAY ZEKÂ\" -> \"Machine Learning in Clinical Psychology and Psy...\"",
+      "zeit": "2026-12-28T16:55:34Z",
+      "bis": "2026-12-30T16:55:34Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Lovis-Schmidt et al.: \"Chancen und Herausforderungen Generativer KI: Eine Perspektive der Fachgruppe\" -> \"General practitioners' adoption of generative a...\"",
+      "zeit": "2026-12-28T16:55:34Z",
+      "bis": "2026-12-30T16:55:34Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Predictive action perception from explicit intention information in autism",
+      "zeit": "2026-12-28T16:55:34Z",
+      "bis": "2026-12-30T16:55:34Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Placebo responses and their clinical implications in Fibromyalgia: A Meta-Analysis using SSRI and SNRI trials",
+      "zeit": "2026-12-28T16:55:34Z",
+      "bis": "2026-12-30T16:55:34Z"
+    },
+    {
+      "typ": "party",
+      "text": "+5 citations!",
+      "zeit": "2026-12-28T16:55:34Z",
+      "bis": "2026-12-30T16:55:34Z",
+      "key": "z2026-12-28T16:55:34Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-28T00:00:02Z",
+  "letzter_erfolg": "2026-12-28T16:55:34Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -853,6 +890,7 @@
     "a0KGHF4GQ4IJ",
     "aLnd0o_JHR0J",
     "aTdXRnAbfccJ",
+    "bGglHepoV6IJ",
     "bO_9xh--3skJ",
     "bQc6fqYlWEUJ",
     "c7uDKrmu1MUJ",
@@ -866,10 +904,13 @@
     "hGRrla1xm7AJ",
     "hJnew5RlU_cJ",
     "hgkPd8r_jdUJ",
+    "i3qWAoLVOzMJ",
     "jE3uq9wNZIEJ",
     "jhiVzDtcpuEJ",
     "lWBpTjxJNLIJ",
     "lmUE2i4LFpwJ",
+    "n3mtIXslwgQJ",
+    "oPbIB8fPWu0J",
     "o_at1IrhOAgJ",
     "qigzVtWiX3gJ",
     "rGG0nrldThEJ",
