@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-29T15:12:29Z",
+  "aktualisiert": "2026-12-29T21:51:47Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 933,
-    "zitationen_5j": 927,
+    "zitationen": 936,
+    "zitationen_5j": 930,
     "h_index": 19,
     "i10_index": 26,
     "pro_jahr": {
@@ -12,8 +12,8 @@
       "2022": 36,
       "2023": 69,
       "2024": 166,
-      "2025": 244,
-      "2026": 391
+      "2025": 245,
+      "2026": 393
     }
   },
   "h_countdown": {
@@ -32,7 +32,7 @@
       "id": "0lqC2iIAAAAJ:W7OEmFMy1HYC",
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
       "jahr": "2021",
-      "zitationen": 71,
+      "zitationen": 72,
       "cites_id": "5642935341936067340,7371601046133265178"
     },
     {
@@ -120,18 +120,18 @@
       "cites_id": "4548434825670834955"
     },
     {
+      "id": "0lqC2iIAAAAJ:LkGwnXOMwfcC",
+      "titel": "Not really nice: a commentary on the recent version of NICE guidelines [NG193: chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management …",
+      "jahr": "2021",
+      "zitationen": 23,
+      "cites_id": "8794984168369011554"
+    },
+    {
       "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
       "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
       "jahr": "2025",
       "zitationen": 22,
       "cites_id": "11115562960752526684"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:LkGwnXOMwfcC",
-      "titel": "Not really nice: a commentary on the recent version of NICE guidelines [NG193: chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management …",
-      "jahr": "2021",
-      "zitationen": 22,
-      "cites_id": "8794984168369011554"
     },
     {
       "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
@@ -169,18 +169,18 @@
       "cites_id": "13628308909483968709"
     },
     {
+      "id": "0lqC2iIAAAAJ:9ZlFYXVOiuMC",
+      "titel": "Experiences from patients in mental healthcare accessing their electronic health records: results from a cross-national survey in Estonia, Finland, Norway, and Sweden",
+      "jahr": "2024",
+      "zitationen": 13,
+      "cites_id": "4828261208276104679"
+    },
+    {
       "id": "0lqC2iIAAAAJ:roLk4NBRz8UC",
       "titel": "Placebo responses and their clinical implications in Fibromyalgia: A Meta-Analysis using SSRI and SNRI trials",
       "jahr": "2021",
       "zitationen": 13,
       "cites_id": "14025907019419823631"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:9ZlFYXVOiuMC",
-      "titel": "Experiences from patients in mental healthcare accessing their electronic health records: results from a cross-national survey in Estonia, Finland, Norway, and Sweden",
-      "jahr": "2024",
-      "zitationen": 12,
-      "cites_id": "4828261208276104679"
     },
     {
       "id": "0lqC2iIAAAAJ:Wp0gIr-vW9MC",
@@ -458,6 +458,31 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss Uni...",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Ovdii et al. 2026: \"Dynamics of quality of life in patients with chronic low back pain during outpatient rehabilitation with medical and psychological support\" -> \"Not really nice: a commentary on the recent ver...\"",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Wang et al. 2026: \"What matters in digital health technology adoption for mental healthcare?-A multistakeholder qualitative study\" -> \"Experiences from patients in mental healthcare...\"",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z"
+    },
+    {
+      "typ": "party",
+      "text": "+3 citations!",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z",
+      "key": "z2026-12-29T21:51:47Z"
+    },
     {
       "typ": "zitiert_in",
       "text": "Cited by Lukek et al. 2026: \"Artificial Intelligence and Professional Readiness in Health Professions Education: A Scoping Review\" -> \"Machine learning in medical education: a survey...\"",

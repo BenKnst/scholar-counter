@@ -8,7 +8,7 @@
     },
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": {
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
-      "zitationen": 71,
+      "zitationen": 72,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
@@ -73,7 +73,7 @@
     },
     "0lqC2iIAAAAJ:LkGwnXOMwfcC": {
       "titel": "Not really nice: a commentary on the recent version of NICE guidelines [NG193: chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management …",
-      "zitationen": 22,
+      "zitationen": 23,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:HDshCWvjkbEC": {
@@ -108,7 +108,7 @@
     },
     "0lqC2iIAAAAJ:9ZlFYXVOiuMC": {
       "titel": "Experiences from patients in mental healthcare accessing their electronic health records: results from a cross-national survey in Estonia, Finland, Norway, and Sweden",
-      "zitationen": 12,
+      "zitationen": 13,
       "jahr": "2024"
     },
     "0lqC2iIAAAAJ:Wp0gIr-vW9MC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 933,
+  "zitationen": 936,
   "h_index": 19,
   "taeglich": {
     "2026-12-02": 887,
@@ -339,13 +339,9 @@
     "2026-12-26": 929,
     "2026-12-27": 928,
     "2026-12-28": 933,
-    "2026-12-29": 933
+    "2026-12-29": 936
   },
   "verlauf": [
-    [
-      "2026-12-21T15:44:47Z",
-      919
-    ],
     [
       "2026-12-22T00:47:04Z",
       919
@@ -417,6 +413,10 @@
     [
       "2026-12-29T15:12:29Z",
       933
+    ],
+    [
+      "2026-12-29T21:51:47Z",
+      936
     ]
   ],
   "events": [
@@ -781,10 +781,35 @@
       "zeit": "2026-12-28T16:55:34Z",
       "bis": "2026-12-30T16:55:34Z",
       "key": "z2026-12-28T16:55:34Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss Uni...",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Ovdii et al. 2026: \"Dynamics of quality of life in patients with chronic low back pain during outpatient rehabilitation with medical and psychological support\" -> \"Not really nice: a commentary on the recent ver...\"",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Wang et al. 2026: \"What matters in digital health technology adoption for mental healthcare?-A multistakeholder qualitative study\" -> \"Experiences from patients in mental healthcare...\"",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z"
+    },
+    {
+      "typ": "party",
+      "text": "+3 citations!",
+      "zeit": "2026-12-29T21:51:47Z",
+      "bis": "2026-12-31T21:51:47Z",
+      "key": "z2026-12-29T21:51:47Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-29T15:12:29Z",
+  "letzter_erfolg": "2026-12-29T21:51:47Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -850,6 +875,7 @@
     "BZE_DLqulPsJ",
     "BjRIc5imUvUJ",
     "BqkABDWjxYkJ",
+    "COxZ9k6u50UJ",
     "D15oaDAzEmsJ",
     "DeirRpbTUjcJ",
     "E4MKXAn6vsoJ",
@@ -864,6 +890,7 @@
     "KchHbVilEHwJ",
     "KyCzwBW8UE4J",
     "L98wUy9fVRYJ",
+    "LA856rxhzj4J",
     "Li7PVLwR6QMJ",
     "MRVBvYjSu_EJ",
     "MSuL-wQG1pgJ",
@@ -871,6 +898,7 @@
     "NKnB16B_x8AJ",
     "NQM2sF8WcQAJ",
     "Nf_-MUdle1gJ",
+    "NhGEKeWdnjAJ",
     "P_rBGCC3pZ0J",
     "Pwfvn3FiKYAJ",
     "Qs8WQaCfqCkJ",
@@ -881,7 +909,10 @@
     "Sb9BuzaznhsJ",
     "TMRGbni-OZ8J",
     "TcIZ4pGNMocJ",
+    "U3-vAt7c-iQJ",
     "Upf-sRNjLnwJ",
+    "V8OB-vheCoQJ",
+    "VFYwEFGrp44J",
     "VSTD3Rj6HU8J",
     "WFbbh71CvxgJ",
     "Xqs-0Tcg81cJ",
@@ -901,10 +932,12 @@
     "eJcP-EsyhAQJ",
     "eYNFzjQyrIAJ",
     "evHYUHYr-EYJ",
+    "ex5nga6lluUJ",
     "f8x4biF7ekAJ",
     "hGRrla1xm7AJ",
     "hJnew5RlU_cJ",
     "hgkPd8r_jdUJ",
+    "htxqRgHLaBAJ",
     "i3qWAoLVOzMJ",
     "jE3uq9wNZIEJ",
     "jhiVzDtcpuEJ",
