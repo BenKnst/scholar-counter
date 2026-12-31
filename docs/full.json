@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-30T21:28:02Z",
+  "aktualisiert": "2026-12-31T14:43:11Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 936,
-    "zitationen_5j": 930,
+    "zitationen": 937,
+    "zitationen_5j": 931,
     "h_index": 19,
     "i10_index": 26,
     "pro_jahr": {
@@ -13,7 +13,7 @@
       "2023": 69,
       "2024": 166,
       "2025": 245,
-      "2026": 393
+      "2026": 394
     }
   },
   "h_countdown": {
@@ -32,7 +32,7 @@
       "id": "0lqC2iIAAAAJ:W7OEmFMy1HYC",
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
       "jahr": "2021",
-      "zitationen": 72,
+      "zitationen": 73,
       "cites_id": "5642935341936067340,7371601046133265178"
     },
     {
@@ -113,6 +113,13 @@
       "cites_id": "15680488993843808062,2015458802928787604"
     },
     {
+      "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
+      "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
+      "jahr": "2025",
+      "zitationen": 23,
+      "cites_id": "11115562960752526684"
+    },
+    {
       "id": "0lqC2iIAAAAJ:4TOpqqG69KYC",
       "titel": "Benchmarking usability of patient portals in Estonia, Finland, Norway, and Sweden",
       "jahr": "2024",
@@ -125,13 +132,6 @@
       "jahr": "2021",
       "zitationen": 23,
       "cites_id": "8794984168369011554"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:hC7cP41nSMkC",
-      "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
-      "jahr": "2025",
-      "zitationen": 22,
-      "cites_id": "11115562960752526684"
     },
     {
       "id": "0lqC2iIAAAAJ:HDshCWvjkbEC",
@@ -169,18 +169,18 @@
       "cites_id": "13628308909483968709"
     },
     {
-      "id": "0lqC2iIAAAAJ:9ZlFYXVOiuMC",
-      "titel": "Experiences from patients in mental healthcare accessing their electronic health records: results from a cross-national survey in Estonia, Finland, Norway, and Sweden",
-      "jahr": "2024",
-      "zitationen": 13,
-      "cites_id": "4828261208276104679"
-    },
-    {
       "id": "0lqC2iIAAAAJ:roLk4NBRz8UC",
       "titel": "Placebo responses and their clinical implications in Fibromyalgia: A Meta-Analysis using SSRI and SNRI trials",
       "jahr": "2021",
       "zitationen": 13,
       "cites_id": "14025907019419823631"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:9ZlFYXVOiuMC",
+      "titel": "Experiences from patients in mental healthcare accessing their electronic health records: results from a cross-national survey in Estonia, Finland, Norway, and Sweden",
+      "jahr": "2024",
+      "zitationen": 12,
+      "cites_id": "4828261208276104679"
     },
     {
       "id": "0lqC2iIAAAAJ:Wp0gIr-vW9MC",
@@ -458,6 +458,25 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Raile 2026: \"Professional Users' Perceptions of an AI-Based Psychotherapy Simulator for Early Training Contexts: Naturalistic Pilot Evaluation\" -> \"Machine Learning in Clinical Psychology and Psy...\"",
+      "zeit": "2026-12-31T14:43:11Z",
+      "bis": "2027-01-02T14:43:11Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Chan 2026: \"Beyond access: realizing the value of patient-accessible digital health records\" -> \"Impact of Patient Online Record Access on Docum...\"",
+      "zeit": "2026-12-31T14:43:11Z",
+      "bis": "2027-01-02T14:43:11Z"
+    },
+    {
+      "typ": "party",
+      "text": "+1 citation!",
+      "zeit": "2026-12-31T14:43:11Z",
+      "bis": "2027-01-02T14:43:11Z",
+      "key": "z2026-12-31T14:43:11Z"
+    },
     {
       "typ": "zitiert",
       "text": "+1 citation: Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss Uni...",

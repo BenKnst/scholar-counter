@@ -8,7 +8,7 @@
     },
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": {
       "titel": "Machine Learning in Clinical Psychology and Psychotherapy Education: A Mixed Methods Pilot Survey of Postgraduate Students at a Swiss University",
-      "zitationen": 72,
+      "zitationen": 73,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:kNdYIx-mwKoC": {
@@ -83,7 +83,7 @@
     },
     "0lqC2iIAAAAJ:hC7cP41nSMkC": {
       "titel": "Impact of Patient Online Record Access on Documentation: Scoping Review",
-      "zitationen": 22,
+      "zitationen": 23,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:M3ejUd6NZC8C": {
@@ -108,7 +108,7 @@
     },
     "0lqC2iIAAAAJ:9ZlFYXVOiuMC": {
       "titel": "Experiences from patients in mental healthcare accessing their electronic health records: results from a cross-national survey in Estonia, Finland, Norway, and Sweden",
-      "zitationen": 13,
+      "zitationen": 12,
       "jahr": "2024"
     },
     "0lqC2iIAAAAJ:Wp0gIr-vW9MC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 936,
+  "zitationen": 937,
   "h_index": 19,
   "taeglich": {
     "2026-12-02": 887,
@@ -340,13 +340,10 @@
     "2026-12-27": 928,
     "2026-12-28": 933,
     "2026-12-29": 936,
-    "2026-12-30": 936
+    "2026-12-30": 936,
+    "2026-12-31": 937
   },
   "verlauf": [
-    [
-      "2026-12-23T13:59:49Z",
-      925
-    ],
     [
       "2026-12-23T20:45:38Z",
       925
@@ -414,6 +411,10 @@
     [
       "2026-12-30T21:28:02Z",
       936
+    ],
+    [
+      "2026-12-31T14:43:11Z",
+      937
     ]
   ],
   "events": [
@@ -803,10 +804,29 @@
       "zeit": "2026-12-29T21:51:47Z",
       "bis": "2026-12-31T21:51:47Z",
       "key": "z2026-12-29T21:51:47Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Raile 2026: \"Professional Users' Perceptions of an AI-Based Psychotherapy Simulator for Early Training Contexts: Naturalistic Pilot Evaluation\" -> \"Machine Learning in Clinical Psychology and Psy...\"",
+      "zeit": "2026-12-31T14:43:11Z",
+      "bis": "2027-01-02T14:43:11Z"
+    },
+    {
+      "typ": "zitiert_in",
+      "text": "Cited by Chan 2026: \"Beyond access: realizing the value of patient-accessible digital health records\" -> \"Impact of Patient Online Record Access on Docum...\"",
+      "zeit": "2026-12-31T14:43:11Z",
+      "bis": "2027-01-02T14:43:11Z"
+    },
+    {
+      "typ": "party",
+      "text": "+1 citation!",
+      "zeit": "2026-12-31T14:43:11Z",
+      "bis": "2027-01-02T14:43:11Z",
+      "key": "z2026-12-31T14:43:11Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-30T21:28:02Z",
+  "letzter_erfolg": "2026-12-31T14:43:11Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",
@@ -859,9 +879,11 @@
     "46Ih6vPU2CQJ",
     "4UT0QhHq6SwJ",
     "4y3ajbKtrMQJ",
+    "5bQjHTfMqIsJ",
     "6j8spOYtjJMJ",
     "7a8LgL2FDN0J",
     "7dAy1-yre6oJ",
+    "7q7pLLvWW9wJ",
     "87VqVIffszYJ",
     "8GlhzfWghu4J",
     "8ISHhVL8yEwJ",
@@ -878,6 +900,7 @@
     "E4MKXAn6vsoJ",
     "EIVPtBUCz-0J",
     "Ek_wefl7fOgJ",
+    "Ga9ga9xjJMAJ",
     "HaJ9EwkBay4J",
     "Ie7XMvRMIW8J",
     "J5h3vvtYMdgJ",
