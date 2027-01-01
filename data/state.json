@@ -18,17 +18,17 @@
     },
     "0lqC2iIAAAAJ:_kc_bZDykSQC": {
       "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
-      "zitationen": 47,
+      "zitationen": 48,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:GnPB-g6toBAC": {
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
-      "zitationen": 54,
+      "zitationen": 55,
       "jahr": "2025"
     },
     "0lqC2iIAAAAJ:0EnyYjriUFMC": {
       "titel": "Patient Online Record Access in English Primary Care: Qualitative Survey Study of General Practitioners’ Views",
-      "zitationen": 37,
+      "zitationen": 38,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:mVmsd5A6BfQC": {
@@ -63,7 +63,7 @@
     },
     "0lqC2iIAAAAJ:ufrVoPGSRksC": {
       "titel": "Predictive action perception from explicit intention information in autism",
-      "zitationen": 28,
+      "zitationen": 29,
       "jahr": "2021"
     },
     "0lqC2iIAAAAJ:4TOpqqG69KYC": {
@@ -93,7 +93,7 @@
     },
     "0lqC2iIAAAAJ:YOwf2qJgpHMC": {
       "titel": "Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
-      "zitationen": 19,
+      "zitationen": 20,
       "jahr": "2023"
     },
     "0lqC2iIAAAAJ:TQgYirikUcIC": {
@@ -173,7 +173,7 @@
     },
     "0lqC2iIAAAAJ:bEWYMUwI8FkC": {
       "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
-      "zitationen": 8,
+      "zitationen": 9,
       "jahr": "2026"
     },
     "0lqC2iIAAAAJ:QIV2ME_5wuYC": {
@@ -312,7 +312,7 @@
       "jahr": "2026"
     }
   },
-  "zitationen": 937,
+  "zitationen": 943,
   "h_index": 19,
   "taeglich": {
     "2026-12-02": 887,
@@ -341,13 +341,10 @@
     "2026-12-28": 933,
     "2026-12-29": 936,
     "2026-12-30": 936,
-    "2026-12-31": 937
+    "2026-12-31": 937,
+    "2027-01-01": 943
   },
   "verlauf": [
-    [
-      "2026-12-24T14:03:30Z",
-      925
-    ],
     [
       "2026-12-24T20:42:46Z",
       927
@@ -415,6 +412,10 @@
     [
       "2026-12-31T21:26:49Z",
       937
+    ],
+    [
+      "2027-01-01T15:08:16Z",
+      943
     ]
   ],
   "events": [
@@ -823,10 +824,53 @@
       "zeit": "2026-12-31T14:43:11Z",
       "bis": "2027-01-02T14:43:11Z",
       "key": "z2026-12-31T14:43:11Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Patient Online Record Access in English Primary Care: Qualitative Survey Study of General Practitioners' Views",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Predictive action perception from explicit intention information in autism",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "party",
+      "text": "+6 citations!",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z",
+      "key": "z2027-01-01T15:08:16Z"
     }
   ],
   "openalex_seen": [],
-  "letzter_erfolg": "2026-12-31T21:26:49Z",
+  "letzter_erfolg": "2027-01-01T15:08:16Z",
   "pubdates": {
     "0lqC2iIAAAAJ:Se3iqnhoufwC": "2022-02-01",
     "0lqC2iIAAAAJ:W7OEmFMy1HYC": "2021",

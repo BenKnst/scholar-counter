@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-31T21:26:49Z",
+  "aktualisiert": "2027-01-01T15:08:16Z",
   "profil": {
     "name": "Anna Kharko",
     "affiliation": "Researcher, Uppsala University | Research Associate, University of Manchester",
-    "zitationen": 937,
-    "zitationen_5j": 931,
+    "zitationen": 943,
+    "zitationen_5j": 937,
     "h_index": 19,
     "i10_index": 26,
     "pro_jahr": {
@@ -12,13 +12,13 @@
       "2022": 36,
       "2023": 69,
       "2024": 166,
-      "2025": 245,
-      "2026": 394
+      "2025": 248,
+      "2026": 396
     }
   },
   "h_countdown": {
     "naechster": 20,
-    "fehlend": 6
+    "fehlend": 5
   },
   "publikationen": [
     {
@@ -46,15 +46,22 @@
       "id": "0lqC2iIAAAAJ:GnPB-g6toBAC",
       "titel": "General practitioners’ adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
       "jahr": "2025",
-      "zitationen": 54,
+      "zitationen": 55,
       "cites_id": "14200263494548522599"
     },
     {
       "id": "0lqC2iIAAAAJ:_kc_bZDykSQC",
       "titel": "The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
       "jahr": "2023",
-      "zitationen": 47,
+      "zitationen": 48,
       "cites_id": "4529283311851755459"
+    },
+    {
+      "id": "0lqC2iIAAAAJ:0EnyYjriUFMC",
+      "titel": "Patient Online Record Access in English Primary Care: Qualitative Survey Study of General Practitioners’ Views",
+      "jahr": "2023",
+      "zitationen": 38,
+      "cites_id": "9212189990119317451"
     },
     {
       "id": "0lqC2iIAAAAJ:mVmsd5A6BfQC",
@@ -62,13 +69,6 @@
       "jahr": "2024",
       "zitationen": 37,
       "cites_id": "7392961711613052760"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:0EnyYjriUFMC",
-      "titel": "Patient Online Record Access in English Primary Care: Qualitative Survey Study of General Practitioners’ Views",
-      "jahr": "2023",
-      "zitationen": 37,
-      "cites_id": "9212189990119317451"
     },
     {
       "id": "0lqC2iIAAAAJ:WF5omc3nYNoC",
@@ -92,18 +92,18 @@
       "cites_id": "15001462598514441189"
     },
     {
+      "id": "0lqC2iIAAAAJ:ufrVoPGSRksC",
+      "titel": "Predictive action perception from explicit intention information in autism",
+      "jahr": "2021",
+      "zitationen": 29,
+      "cites_id": "2358699300508183563"
+    },
+    {
       "id": "0lqC2iIAAAAJ:eQOLeE2rZwMC",
       "titel": "Preparing Patients and Clinicians for Open Notes in Mental Health: Qualitative Inquiry of International Experts",
       "jahr": "2021",
       "zitationen": 29,
       "cites_id": "4470806166764696819"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:ufrVoPGSRksC",
-      "titel": "Predictive action perception from explicit intention information in autism",
-      "jahr": "2021",
-      "zitationen": 28,
-      "cites_id": "2358699300508183563"
     },
     {
       "id": "0lqC2iIAAAAJ:qxL8FJ1GzNcC",
@@ -141,18 +141,18 @@
       "cites_id": "12234286455605191323"
     },
     {
+      "id": "0lqC2iIAAAAJ:YOwf2qJgpHMC",
+      "titel": "Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
+      "jahr": "2023",
+      "zitationen": 20,
+      "cites_id": "1286322144384032535"
+    },
+    {
       "id": "0lqC2iIAAAAJ:M3ejUd6NZC8C",
       "titel": "Users’ Experiences With Online Access to Electronic Health Records in Mental and Somatic Health Care: Cross-Sectional Study",
       "jahr": "2023",
       "zitationen": 19,
       "cites_id": "12600714358760568680"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:YOwf2qJgpHMC",
-      "titel": "Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
-      "jahr": "2023",
-      "zitationen": 19,
-      "cites_id": "1286322144384032535"
     },
     {
       "id": "0lqC2iIAAAAJ:TQgYirikUcIC",
@@ -204,18 +204,18 @@
       "cites_id": "5134881800995161251"
     },
     {
+      "id": "0lqC2iIAAAAJ:bEWYMUwI8FkC",
+      "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "jahr": "2026",
+      "zitationen": 9,
+      "cites_id": "12174365287269176324"
+    },
+    {
       "id": "0lqC2iIAAAAJ:3fE2CSJIrl8C",
       "titel": "Patients' Experiences of Unwanted Access to Their Online Health Records",
       "jahr": "2023",
       "zitationen": 9,
       "cites_id": "7953052742669945755"
-    },
-    {
-      "id": "0lqC2iIAAAAJ:bEWYMUwI8FkC",
-      "titel": "Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
-      "jahr": "2026",
-      "zitationen": 8,
-      "cites_id": "12174365287269176324"
     },
     {
       "id": "0lqC2iIAAAAJ:R3hNpaxXUhUC",
@@ -458,6 +458,49 @@
   ],
   "zitierend_openalex": [],
   "ereignisse": [
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: General practitioners' adoption of generative artificial intelligence in clinical practice in the UK: An updated online survey",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: The NORDeHEALTH 2022 patient survey: cross-sectional study of national patient portal users in Norway, Sweden, Finland, and Estonia",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Patient Online Record Access in English Primary Care: Qualitative Survey Study of General Practitioners' Views",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Predictive action perception from explicit intention information in autism",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors, Omissions, and Offenses in the Health Record of Mental Health Care Patients: Results from a Nationwide Survey in Sweden",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "zitiert",
+      "text": "+1 citation: Errors in AI-transformed patient-centered mental health documentation written by psychiatrists: qualitative pre-post study",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z"
+    },
+    {
+      "typ": "party",
+      "text": "+6 citations!",
+      "zeit": "2027-01-01T15:08:16Z",
+      "bis": "2027-01-03T15:08:16Z",
+      "key": "z2027-01-01T15:08:16Z"
+    },
     {
       "typ": "zitiert_in",
       "text": "Cited by Raile 2026: \"Professional Users' Perceptions of an AI-Based Psychotherapy Simulator for Early Training Contexts: Naturalistic Pilot Evaluation\" -> \"Machine Learning in Clinical Psychology and Psy...\"",
